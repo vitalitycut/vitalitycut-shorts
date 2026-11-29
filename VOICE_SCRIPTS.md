@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## nine-hours-after-fifty
+**Topic:** University of Turku / BMJ Group analysis of two Finnish cohorts: sleep problems and long sleep after 50 vs working life expectancy (Body Clock) · **Length:** about 20 seconds
+
+> Sleeping nine hours or more after fifty? It might be worth a second look. In Finnish data on more than seventy thousand workers, people over fifty with severe sleep problems, or nine-plus hours a night, spent months fewer in work. It's a link, not proof. Long sleep can be a sign of other health issues. Follow for more on your body clock.
+
+**Sources:** Myllyntausta S, Heikkilä K, Pentti J, et al., "Sleep disturbances and sleep duration as predictors of working life expectancy among adults aged 50 years and older in Finland," Occupational & Environmental Medicine (online Aug 18, 2026; DOI 10.1136/oemed-2025-110766), via BMJ Group release (Aug 18, 2026: observational; Finnish Public Sector study, 70,339 employees, 80% women, 2000–16, and HeSSup, 6,071 randomly sampled adults, 1998–2013; self-reported sleep at first survey after 50; working life expectancy age 50–68 from pension records; no disturbance 13 y 5 mo vs moderate 13 y vs severe 12 y 10 mo; ≥9 h sleep about 9 fewer months in FPS and just over 30 fewer in HeSSup; short vs mid-range sleep no clear difference; can't establish cause; unmeasured health, behaviour and shift-work confounders), Newsweek (Aug 19, 2026; lead author Saana Myllyntausta: long sleepers were only 2–5% of participants, "a highly selected group," treat with caution) and ScienceDaily repost (Nov 28, 2026). Don't tell anyone to sleep less; frame long sleep as something to notice, not a cause.
+
+---
+
+## urolithin-brain
+**Topic:** University of Oklahoma randomized trial in JAMA Network Open: urolithin A supplement, blood-vessel function and brain blood flow in middle-aged adults with obesity (Hype Check) · **Length:** about 20 seconds
+
+> Urolithin A is sold as an anti-aging supplement. Does it help your brain? In a small, four-week trial of fifty adults with obesity, it didn't improve blood-vessel function, the main goal. Blood flow to the brain during a memory task went up, but memory and attention didn't. It's early. Ask your doctor before trying supplements. Follow before you buy the next trend.
+
+**Sources:** da Costa Pinaffi-Langley AC, Gulej R, Kaposzta Z, et al., "Urolithin A and Endothelial and Cerebrovascular Function in Middle-Aged Adults With Obesity: A Randomized Clinical Trial," JAMA Network Open 2026; 9(10): e2638047 (Oct 9, 2026; DOI 10.1001/jamanetworkopen.2026.38047), via University of Oklahoma release on EurekAlert (Nov 11, 2026: double-blind, 50 adults aged 40–64 with obesity, 4 weeks; first human study reporting a cerebrovascular effect; funded by the American Heart Association and the Reynolds Foundation; co-author Andriy Yabluchanskiy: no measurable improvements in memory or attention, longer use needed), Epocrates (Oct 14, 2026: primary outcome flow-mediated dilation +1.3 vs +0.3 points, no meaningful benefit; task-evoked brain blood-flow responses significantly greater on fNIRS, mostly left dorsolateral prefrontal cortex; no change in task accuracy or reaction time; ~3/4 women; single site), Newsweek (Nov 13, 2026; Buck Institute's Julie Andersen, not involved: "an encouraging preliminary trial"; headache most common side effect) and ScienceDaily repost (Nov 26, 2026). Never show a dose on screen; supplement framing stays "unproven."
+
+---
+
 ## work-vs-play-brain
 **Topic:** USC-led Lancet Public Health meta-analysis on the "physical activity paradox": leisure exercise vs physically demanding work and dementia risk (Myth or Fact) · **Length:** about 20 seconds
 
