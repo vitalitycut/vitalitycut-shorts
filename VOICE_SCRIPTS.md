@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## xanthan-gum-rats
+**Topic:** UNIFESP rat study in PLOS One: chronic xanthan gum (common thickener) and mild colon inflammation (Food on Trial) · **Length:** about 20 seconds
+
+> That thickener in your sauces and gluten-free bread is called xanthan gum. In a Brazilian study, rats fed it for ten weeks developed mild colon inflammation and shifts in gut bacteria, more at higher doses. But these were rats, not people, and the researchers say small amounts may be fine. Follow and pick the next food we put on trial.
+
+**Sources:** Silva Rischiteli AB, Oller C, et al., "Xanthan gum intake modifies the colon microbiota profile and causes mild colon inflammation in rats," PLOS One 2026; 21(4): e0347232 (DOI 10.1371/journal.pone.0347232), Federal University of São Paulo (UNIFESP), FAPESP-funded, via Agência FAPESP (Jul 13, 2026: 10 weeks of chronic feeding; stronger inflammation at medium and high doses; more lymphocytes, higher IL-1β/TNF-α, higher Claudin-2 = weaker barrier; overall diversity unchanged but Elusimicrobiota up; Rischiteli: "It's possible that occasional use in small amounts as an additive doesn't harm health"), News-Medical (Jul 13, 2026) and ScienceDaily repost (Nov 30, 2026: rat findings "do not independently establish" the same in humans; human studies needed). Animal study only: never say it harms people, never mention doses, and skip the FAPESP caption's "causal link" to the 2012 infant cases (the rat study didn't examine them).
+
+---
+
+## b12-muscle-energy
+**Topic:** Cornell cell and mouse study in The Journal of Nutrition: vitamin B12 and muscle mitochondria energy (Hype Check) · **Length:** about 20 seconds
+
+> Vitamin B12 might matter more for your muscles than you think. Cornell researchers found that low B12 hurt how muscle cells make energy, and in older mice, B12 improved that energy machinery. But this is cells and mice, not people, and it doesn't mean B12 shots give you energy. Ask your doctor before supplementing. Follow before you buy the next trend.
+
+**Sources:** Field MS, Thalacker-Mercer A, et al., "Vitamin B12 Supports Skeletal Muscle Oxidative Phosphorylation Capacity in Male Mice," The Journal of Nutrition 2026; 156(3): 101367 (DOI 10.1016/j.tjnut.2026.101367), via Cornell Chronicle (Jan 20, 2026: cell models plus mice; Field: "This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production" and "This sets the stage for a future controlled human trial"; findings need confirmation in humans), ScienceDaily repost (Nov 30, 2026: B12 supplementation in aged mice improved muscle mitochondrial function; further human studies needed) and Newsweek (Jun 26, 2026: current evidence doesn't support B12 shots for energy, weight loss or performance in people with normal levels). No doses on screen; don't use Newsweek's uracil or "female mice" details (not in the Cornell paper).
+
+---
+
 ## nine-hours-after-fifty
 **Topic:** University of Turku / BMJ Group analysis of two Finnish cohorts: sleep problems and long sleep after 50 vs working life expectancy (Body Clock) · **Length:** about 20 seconds
 

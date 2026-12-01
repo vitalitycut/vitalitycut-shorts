@@ -1,0 +1,13 @@
+{"tag":"BODY CLOCK · NIGHT OWLS & WORKING LIFE","series":"Body Clock","seed":8123,"format":"3-things",
+ "bg_top":"#0E1026","bg_bottom":"#04050F","fg":"#EEF0FA","accent":"#FFB86B","muted":"#A9ADC4","chip_fg":"#2A1600",
+ "particles":"orbs","particle":"#FFB86B","chord":[41.2,61.74,77.78,92.5],
+ "beats":[
+  {"label":"","text":"Night owl is more than a **sleep quirk.**","dur":3.0},
+  {"label":"The cohort","text":"**5,679** Finns rated their body clock at age **46,** then were followed for **12 years.**","note":"Univ. of Oulu, Occup. & Environ. Medicine, 2026","dur":5.6},
+  {"label":"Thing 1","text":"Evening types were about **70%** more likely to need a **disability pension,** in **men and women.**","dur":5.8},
+  {"label":"Thing 2","text":"The link held after accounting for **education** and **type of job.**","dur":4.6},
+  {"label":"Thing 3","text":"An earlier look at the same group: owls had about **twice** the odds of rating their **work ability** as poor.","note":"Univ. of Oulu, Occup. & Environ. Medicine, 2021","dur":6.2},
+  {"label":"Possible why","text":"Researchers point to **sleep problems** from a clashing body clock, and less healthy **habits.**","dur":5.4},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"**Observational,** one Finnish cohort, and later health changes weren't tracked. It **doesn't** prove your clock is to blame.","dur":6.6},
+  {"label":"","text":"Follow if your **best hours** start after dark.","dur":3.4}
+ ]}
