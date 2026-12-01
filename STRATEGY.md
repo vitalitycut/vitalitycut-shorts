@@ -2,14 +2,14 @@
 
 The performance review task rewrites this file every 3 days from real YouTube numbers in Metricool. The daily autopilot reads it before picking topics.
 
-_Last updated: 2026-11-28. Data: 42 Shorts published Oct 23–Nov 8 08:00; **nothing published since** (20 days; Metricool limit; the 10-video backlog in `videos/` is still unposted and **nothing is scheduled in Metricool for Nov 25–Dec 10**). Channel totals through Nov 24: **2,439 views total** (+5 since the last review: Nov 22 **2**, Nov 23 **2**, Nov 24 **1**; Nov 18 and Nov 25–27 not reported yet). **Subscribers: 2** (unchanged since Nov 17). Metricool still returns **no per-video rows** (6th review in a row), so no video can be ranked and every pattern below is tentative._
+_Last updated: 2026-12-01 (05:50 ET). Data: 42 Shorts published Oct 23–Nov 8 08:00; **nothing published since** (23 days; Metricool limit). The 10-video backlog in `videos/` is still unposted and, as of 05:50 ET today, **nothing is scheduled in Metricool for Nov 25–Dec 15** (today's 12:00 restart post has not been scheduled yet). Channel totals through Nov 24: **2,439 views total** (**+0 since the last review**: Metricool has not reported views for any day after Nov 24, and Nov 18 is still missing). **Subscribers: 2** (unchanged since Nov 17). Metricool still returns **no per-video rows** (7th review in a row; re-checked Oct 23–Dec 1 and Nov 1–30), so no video can be ranked and every pattern below is tentative._
 
-_Monetization (YPP): 2 / 1,000 subs (0.2%) and 2,439 / 10M Shorts views in 90 days (0.024%; 0.012% of the 20M bar from Feb 1, 2027). Fan-funding tier: 2 / 500 subs (0.4%), 2,439 / 3M views (0.08%). At the current 1–2 views/day neither is reachable; posting has to restart first._
+_Monetization (YPP): 2 / 1,000 subs (0.2%) and 2,439 / 10M Shorts views in 90 days (0.024%; 0.012% of the 20M bar from Feb 1, 2027). Fan-funding tier: 2 / 500 subs (0.4%), 2,439 / 3M views (0.08%). The whole channel is inside the 90-day window, so 2,439 is also the 90-day total. At the current 1–2 views/day neither is reachable; posting has to restart first._
 
 ## ⛔ Posting is blocked: Metricool's monthly limit
 Both months, exactly **20 posts** went out through Metricool before the errors began (Oct 24–31, then Nov 1–Nov 8 08:00). Every post after that returned "You have reached your Metricool account limit." The 20-a-month cap is inferred from the post log, not confirmed with Metricool.
 
-**This is still the only thing that matters.** With no uploads for 20 days the channel has fallen from ~184 views/day (3-upload days) to **1–3 views/day** (Nov 19–24: 3, 3, 1, 2, 2, 1). The back catalogue is effectively dead. **Dec 1 is 3 days away** and it is the restart: the Dec 1 run must schedule `coffee-gut-motility` for 12:00 ET and confirm it with `getScheduledPosts`. If that post errors too, the cap is not monthly and the owner has to act.
+**This is still the only thing that matters.** With no uploads for 23 days the channel has fallen from ~184 views/day (3-upload days) to **1–3 views/day** (Nov 19–24: 3, 3, 1, 2, 2, 1). The back catalogue is effectively dead. **Today (Dec 1) is the restart:** today's run must schedule `coffee-gut-motility` for 12:00 ET and confirm it with `getScheduledPosts`. If that post errors too, the cap is not monthly and the owner has to act. (The Nov 30 run left no commit and only 1 Clip Desk scout card; if a run fails partway, the next run should still do its scheduling step first.)
 
 Until the owner upgrades the plan, or writes "Metricool limit raised" at the top of this file:
 - **Don't schedule anything in Metricool before Dec 1.** Every post will fail.
@@ -63,7 +63,7 @@ No per-video data yet (Metricool's YouTube video list returns empty, and its vid
 - **Repeated CTA wording:** never reuse a CTA phrase from the last 10 videos.
 
 ## Format mix
-Last 5 scripts (Nov 10–15, no new scripts since; 0 new in the 13 days to Nov 28): what-happens-when ×2, x-vs-y, myth-vs-fact, quick-explainer. **All 5 are 32–34 seconds with 7–8 beats**: length has stopped varying. None has a `series` field yet (added to the pipeline Nov 18). Nothing over 37s or under 28s since Nov 1.
+Last 5 scripts (Nov 10–15, no new scripts since; 0 new in the 16 days to Dec 1): what-happens-when ×2, x-vs-y, myth-vs-fact, quick-explainer. **All 5 are 32–34 seconds with 7–8 beats**: length has stopped varying. None has a `series` field yet (added to the pipeline Nov 18). Nothing over 37s or under 28s since Nov 1.
 - Keep the `"format"` and `"series"` fields on every script.
 - Next videos: **"3 things"** (unused recently), **myth vs fact**, **X vs Y**. Never repeat a format on consecutive days.
 - Length: next 3 videos should be roughly **24s (6 beats)**, **40–45s (8 beats)**, and one in between. No two in a row within 3s of each other.
@@ -81,9 +81,9 @@ Since July 16, 2026, YouTube doesn't monetize repetitive or templated content wi
 - Same-day videos must differ in format, hook style, palette and tag line. Vary the "The study" / middle label wording (keep the Reality check beat itself) and the CTA line.
 
 ## Experiments queue (Dec 1–3 restart)
-Nothing can be scored until videos post. Nov 29–30: no new videos, no Metricool scheduling (see the blocked section). From Dec 1 each run schedules that day's backlog video, and makes 1 new series video once the backlog is under 10.
+Nothing can be scored until videos post. From today (Dec 1) each run schedules that day's backlog video, and makes 1 new series video once the backlog is under 10.
 1. **Restart test (Dec 1–3):** coffee-gut (33s) → four-minute-strength (22s) → oatmeal myth (34s), 1 a day at 12:00 ET. Compare each day's channel views to the 1-upload baseline (23 and 112) and the 0-upload floor (now ~2). If a day comes in under 20, the upload probably failed: check `getScheduledPosts`.
 2. **Length test (carried over 5 reviews, now built into the Dec order):** 22–24s Shorts (Dec 2, Dec 4) vs 32–34s (Dec 1, 3, 5), by next-day channel views. Needs per-video data to be conclusive.
 3. **First series video + hook variety (from Dec 8, made Dec 8 for Dec 9):** a **Myth or Fact** or **Food on Trial** episode with a bold-claim hook, no "If you" and no "read this" (e.g. "Bread isn't the problem."). Compare its first-day channel views with the backlog uploads, and watch subscribers.
 
-**Owner action needed (raised in every review since Nov 10, still not done as of Nov 28):** (a) reconnect the YouTube account in Metricool (per-video sync looks stopped since ~Oct 25) so videos can be ranked; (b) either raise the Metricool plan or hand-upload the backlog now: each idle day costs ~60–180 views; (c) recording any script in `VOICE_SCRIPTS.md` into `voice/` is still the biggest unused anti-template safeguard.
+**Owner action needed (raised in every review since Nov 10, still not done as of Dec 1):** (a) reconnect the YouTube account in Metricool (per-video sync looks stopped since ~Oct 25) so videos can be ranked; (b) either raise the Metricool plan or hand-upload the backlog now: each idle day costs ~60–180 views; (c) recording any script in `VOICE_SCRIPTS.md` into `voice/` is still the biggest unused anti-template safeguard.
