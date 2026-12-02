@@ -1,0 +1,12 @@
+{"tag":"HYPE CHECK · TURMERIC FOR SORE KNEES","series":"Hype Check","seed":5207,"format":"myth-vs-fact",
+ "bg_top":"#1C0F24","bg_bottom":"#08040C","fg":"#FBF2FF","accent":"#FF9F1C","muted":"#BBA8C6","chip_fg":"#2B1500",
+ "particles":"fibers","particle":"#FF9F1C","chord":[38.89,58.27,73.42,87.31],
+ "beats":[
+  {"label":"","text":"Turmeric for knee pain? **Not so fast.**","dur":3.0},
+  {"label":"The myth","text":"Turmeric pills **ease** arthritis **pain.**","dur":3.2},
+  {"label":"The evidence","text":"**9** trials, **1,245** people with knee **osteoarthritis.**","note":"Cochrane review, Nov 2026","dur":4.2},
+  {"label":"The verdict","text":"Versus a **placebo:** little to **no** real pain relief. Not shown to beat **anti-inflammatories** either.","dur":5.6},
+  {"label":"Plot twist","text":"**10** more trials were left out over **trustworthiness** concerns.","dur":4.2},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"**Low-certainty** evidence, trials of **3 months** or less. Side effects are **unclear.**","dur":5.2},
+  {"label":"","text":"Follow so your next **supplement** buy is an **informed** one.","dur":3.4}
+ ]}

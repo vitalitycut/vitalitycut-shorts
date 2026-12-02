@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## lift-on-tirzepatide
+**Topic:** University of Western Australia T-REx randomized trial in Nature Medicine: resistance training during tirzepatide weight loss, lean tissue and strength (Stronger for Longer) · **Length:** about 20 seconds
+
+> On a weight-loss jab? Your muscles might want a word. In a forty-week trial of a hundred and twenty adults aged fifty to seventy on tirzepatide, those who also lifted three times a week lost about a quarter less lean tissue, and got stronger, while the non-lifters got weaker. It's one trial, in one group of people. Talk to your doctor first. Follow for one longevity habit at a time.
+
+**Sources:** Green DJ, Haynes A, Underwood DR, et al., "Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial," Nature Medicine 2026 (DOI 10.1038/s41591-026-04752-5), via University of Western Australia release on ScienceDaily (Dec 1, 2026: 120 men and postmenopausal women aged 50–70, no type 2 diabetes, 40 weeks, three resistance sessions a week; weight loss ~22 kg in both groups; trained group lost "25 percent less lean tissue"; strength up ~10% with training vs down ~10% without) and News-Medical (Nov 12, 2026: lean soft tissue lost 4.7 kg vs 3.6 kg by DXA, about 23% less; supervised one-hour sessions; DXA measures lean soft tissue, not muscle directly; may not apply to younger, active people or those with diabetes or heart disease; Eli Lilly supplied the drug only). Say "about a quarter," never a dose; no weight-loss pressure; don't frame the drug as recommended.
+
+---
+
+## ultra-processed-eight-risks
+**Topic:** BMJ Group dose-response meta-analysis in Family Medicine and Community Health: ultra-processed food and 8 chronic health outcomes in 8.8 million adults (Food on Trial) · **Length:** about 20 seconds
+
+> Ultra-processed food was put on trial with almost nine million people. Across fifty-one studies, the heaviest eaters had higher risks of eight problems, from digestive disease to heart events and anxiety. But diets were self-reported, and heavy eaters may differ in other ways, so it can't prove cause. Follow and choose the next food we put on trial.
+
+**Sources:** "Ultra-processed food consumption and risk of multiple chronic diseases among 8,819,894 adults from 51 prospective cohorts: a dose-response meta-analysis," Family Medicine and Community Health 2026; 14(Suppl 5): e003925 (DOI 10.1136/fmch-2026-003925), via BMJ Group release (Sep 22, 2026: 51 prospective cohorts, 8,819,894 adults aged 23–77 on average, 2–32 years follow-up; high intake linked to digestive diseases +31%, depression/anxiety +27%, cardiovascular events +24%, metabolic syndrome/diabetes +24%, obesity +23%, death from any cause +18%, cancer +12%, high blood pressure +11%; per extra 100 g/day cardiovascular events +14%; all studies used subjective dietary assessments; lifestyle patterns "difficult to fully adjust for") and ScienceDaily repost (Nov 30, 2026: "cannot establish a direct causal relationship"). Don't say UPF causes disease; keep cancer to the list only (no cancer claims on screen).
+
+---
+
 ## xanthan-gum-rats
 **Topic:** UNIFESP rat study in PLOS One: chronic xanthan gum (common thickener) and mild colon inflammation (Food on Trial) · **Length:** about 20 seconds
 
