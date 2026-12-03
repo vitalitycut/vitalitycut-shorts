@@ -1,0 +1,11 @@
+{"tag":"HER HEALTH · MIDLIFE MOOD, THEN VS NOW","series":"Her Health","seed":6311,"format":"x-vs-y",
+ "bg_top":"#0B1F1C","bg_bottom":"#030A09","fg":"#F0FAF7","accent":"#FF7A8A","muted":"#A7BDB8","chip_fg":"#2A0A10",
+ "particles":"orbs","particle":"#FF7A8A","chord":[43.65,65.41,82.41,98.0],
+ "beats":[
+  {"label":"","text":"Not every **40s slump** is perimenopause.","dur":2.8},
+  {"label":"2013 vs 2023","text":"**9,000+** Australian women aged **40–65,** surveyed a **decade** apart.","note":"Monash Univ., Climacteric, Dec 2026","dur":4.2},
+  {"label":"Then vs now","text":"Before perimenopause, moderate-to-severe **depressive** symptoms: **12.2%** then, **30.3%** now.","dur":4.8},
+  {"label":"The twist","text":"After adjusting for age, work and **housing** stress, the drop held **only** before perimenopause.","dur":5.0},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Two **different** groups of women, not the same ones followed. It shows a **trend,** not the **cause.**","dur":4.6},
+  {"label":"","text":"Follow for **women's health** research, minus the guesswork.","dur":2.8}
+ ]}

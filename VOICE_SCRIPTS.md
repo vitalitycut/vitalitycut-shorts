@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## vitamin-d-sleep-minutes
+**Topic:** Johns Hopkins Bloomberg School / National Institute on Aging analysis of the Baltimore Longitudinal Study of Aging: blood vitamin D and wrist-measured sleep in older adults (Body Clock) · **Length:** about 20 seconds
+
+> Could low vitamin D be costing you sleep? Johns Hopkins researchers measured sleep with wrist trackers in four hundred sixty older adults. People with the highest vitamin D slept nearly twenty minutes longer a night than those with the lowest. But it's a snapshot link, not proof. Ask your doctor before supplementing. Follow for one sleep study at a time.
+
+**Sources:** Chen D, Spira AP, et al., "Association of vitamin D and B12 levels with actigraphic sleep in cognitively unimpaired middle-aged and older adults," The Journals of Gerontology, Series A, 2026; 81(11) (DOI 10.1093/gerona/glag212), via Johns Hopkins release on ScienceDaily (Dec 2, 2026: 460 adults, average age ~71, evaluated 2012–2019; serial cross-sectional design; highest vitamin D group slept "nearly 20 minutes longer each night"; deficient group ~23 minutes less; researchers say it does "not demonstrate that higher vitamin D levels directly improve sleep"; source of vitamin D unknown; B12 findings "inconclusive"). Never show a dose; don't say supplements improve sleep.
+
+---
+
+## twenty-minute-ride-brain
+**Topic:** University of Iowa intracranial-EEG study in Brain Communications: one 20-minute cycling session and hippocampal "ripple" brain waves (Stronger for Longer) · **Length:** about 20 seconds
+
+> Twenty minutes on a bike, and your brain changes its rhythm. University of Iowa researchers recorded straight from inside the brains of fourteen epilepsy patients who already had implanted electrodes. After one ride, memory-linked brain waves called ripples fired more often. But it's a tiny group, and memory itself wasn't tested. Follow for one habit worth keeping.
+
+**Sources:** Cardenas A, Ramirez-Villegas J, Voss MW, et al., "Exercise enhances hippocampal-cortical ripple interactions in the human brain," Brain Communications 2026; 8(2) (DOI 10.1093/braincomms/fcag041), via University of Iowa release on ScienceDaily (Dec 3, 2026: 14 patients with epilepsy aged 17–50; warm-up then 20 minutes of stationary cycling; more frequent hippocampal ripples interacting with learning/memory regions afterwards; researchers "have yet to establish" whether this means better memory performance; all participants had epilepsy). Don't claim exercise improves memory from this study; no effect sizes were reported.
+
+---
+
 ## lift-on-tirzepatide
 **Topic:** University of Western Australia T-REx randomized trial in Nature Medicine: resistance training during tirzepatide weight loss, lean tissue and strength (Stronger for Longer) · **Length:** about 20 seconds
 
