@@ -1,0 +1,12 @@
+{"tag":"FOOD ON TRIAL · ULTRA-PROCESSED, 2 WEEKS","series":"Food on Trial","seed":8842,"format":"what-happens-when",
+ "bg_top":"#1A0B24","bg_bottom":"#07030C","fg":"#F8F4FB","accent":"#B8F15A","muted":"#BBAFC6","chip_fg":"#1E2A00",
+ "particles":"fibers","particle":"#B8F15A","chord":[41.2,61.74,82.41,98.0],
+ "beats":[
+  {"label":"","text":"Two weeks of **ultra-processed** food. Then a **scan.**","dur":3.2},
+  {"label":"The setup","text":"**22** adults aged **18–25** ate two diets, **two weeks** each, in random order.","note":"Virginia Tech, Obesity, Nov 2026","dur":5.4},
+  {"label":"Same nutrients","text":"One was **81%** ultra-processed. One had **none.** Same calories, sugar, fat and **fiber.**","dur":5.8},
+  {"label":"In the scanner","text":"Brain scans tracked the reaction to sips of a **milkshake.**","dur":4.8},
+  {"label":"What changed","text":"Ages **18–21:** a **self-control** region reacted **less** after ultra-processed weeks. Ages 22–25: no clear change.","dur":6.0},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Only **22** people, and the age split was **exploratory.** The brain change didn't track how much they **ate.**","dur":6.2},
+  {"label":"","text":"Follow, then name the next food in the **dock.**","dur":3.4}
+ ]}

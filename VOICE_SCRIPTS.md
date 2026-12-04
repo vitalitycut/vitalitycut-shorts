@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## carnitine-inflamed-mice
+**Topic:** Yale School of Medicine study in Cell: L-carnitine (red meat, fitness supplements) and the pyrin inflammasome in already-inflamed mice (Hype Check) · **Length:** about 20 seconds
+
+> That carnitine in your gym supplement? Yale scientists gave it to mice that already had severe, sepsis-like inflammation, expecting it to help. Instead, the mice did much worse. But carnitine alone didn't cause inflammation, and red meat wasn't tested. The researchers say it's probably safe most of the time. Follow before you buy the next trend.
+
+**Sources:** Elliott EI, … Wang A, "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion," Cell 2026 (DOI 10.1016/j.cell.2026.09.015), via Yale School of Medicine release on Newswise (Oct 20, 2026: mice and human immune cells; carnitine given back to LPS-inflamed mice made them "much worse" and raised mortality via pyrin inflammasome → IL-17; "carnitine by itself did not induce inflammation"; "We did not study red meat as a whole"; "probably safe most of the time") and ScienceDaily repost (Dec 3, 2026: "A substantial background of inflammation was required, and we do not yet know what inflammatory context might produce this effect in people"). Mouse study only: never say carnitine harms people, no doses.
+
+---
+
+## tyrosine-mens-lifespan
+**Topic:** University of Hong Kong / University of Georgia UK Biobank cohort and Mendelian randomization study in Aging: blood tyrosine and lifespan in men (Stronger for Longer) · **Length:** about 20 seconds
+
+> Why do men die younger? One amino acid might be part of the story. In over two hundred seventy thousand UK adults, men with higher blood tyrosine had about one year shorter predicted lifespan. In women, the link was weaker. But this is about your body's own levels, not proof that supplements or foods shorten life. Follow for one longevity habit at a time.
+
+**Sources:** Zhao JV, Sun Y, Zhang J, Ye K, "The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study," Aging 2025/2026 (DOI 10.18632/aging.206326), via News-Medical (Mar 1, 2026: ~272,475 UK Biobank participants, 23,964 deaths; tyrosine linked to higher mortality overall and in males; MR "approximately one year of life per SD increase in tyrosine" in men, "weaker and less consistent evidence in females"; limited power for sex differences; MR reflects "lifelong effect of endogenous circulating levels rather than short-term dietary supplementation") and ScienceDaily (Dec 3, 2026: 0.91 fewer years per SD in men; "does not demonstrate that taking tyrosine supplements or eating foods rich in tyrosine will shorten a person's life"). Don't advise avoiding tyrosine foods; no doses.
+
+---
+
 ## vitamin-d-sleep-minutes
 **Topic:** Johns Hopkins Bloomberg School / National Institute on Aging analysis of the Baltimore Longitudinal Study of Aging: blood vitamin D and wrist-measured sleep in older adults (Body Clock) · **Length:** about 20 seconds
 
