@@ -12,7 +12,7 @@ October and November each stopped at exactly **20 posts** ("You have reached you
 Until the owner upgrades the plan, or writes "Metricool limit raised" at the top of this file:
 - **Schedule 1 a day at 12:00 ET**, only that day's post, and confirm it with `getScheduledPosts`. Put any `ERROR` at the top of the run summary. If a post errors before Dec 20, the cap is lower than 20: stop and report.
 - **Order for the rest of the backlog** (lengths still alternate):
-  1. Dec 4 `2026-11-08-lonely-sleep-waves` (24s, 6 beats) ← **not scheduled yet at 05:50 ET; today's run must do it**
+  1. Dec 4 `2026-11-08-lonely-sleep-waves` (24s, 6 beats) ← scheduled Dec 4 06:49 ET, PENDING
   2. Dec 5 `2026-11-14-eggs-brain-alzheimers` (32s, quick-explainer, food staple)
   3. Dec 6 `2026-12-02-turmeric-knee-pain` (29s, myth-vs-fact, Hype Check)
   4. Dec 7 `2026-11-12-bones-walking-vs-sport` (33s, x-vs-y)
@@ -20,7 +20,7 @@ Until the owner upgrades the plan, or writes "Metricool limit raised" at the top
   6. Dec 9 `2026-12-01-night-owl-working-life` (41s, 3-things, Body Clock)
   7. Dec 10 `2026-11-08-modern-life-gut` (29s)
   8. Dec 11 `2026-11-10-night-shift-body-clock` (32s): Body Clock 2 days after night-owl, fine.
-  Drop the stale AHA-abstract ones (`energy-drink-reports`, `bp-night-dip-wearable`). From Dec 12, post new videos (one made the day before).
+  Drop the stale AHA-abstract ones (`energy-drink-reports`, `bp-night-dip-wearable`). From Dec 12, post new videos (one made the day before). First up: Dec 12 `2026-12-04-upf-two-weeks-brain` (35s, what-happens-when, Food on Trial).
 - **Retitle the "read this" backlog when scheduling.** The Metricool title is set at scheduling, so don't reuse the Clip Desk title for eggs, modern-life or night-shift. Use a question or bold claim instead, e.g. "Eggs 5x a week and Alzheimer's risk #shorts" or "Do eggs help an aging brain? #shorts" (keep any number matching the script).
 - **Make 1 new video a day** (the backlog is 8 usable videos, enough to Dec 11). Don't build more than ~5 days of backlog: findings go stale and the cap limits posting.
 
