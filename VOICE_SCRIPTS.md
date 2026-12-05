@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## bolotana-women-100
+**Topic:** University of Sassari / UIC study in Frontiers in Aging: women in the Sardinian village of Bolotana and survival from 70 to 100 (Her Health) · **Length:** about 20 seconds
+
+> There's a village in Sardinia where women keep beating the odds. In Bolotana, a woman who reaches seventy has nearly a fourteen percent chance of reaching a hundred. Across Italy, it's about three and a half. The hilly streets, local food and close families might help, but nobody's tested that yet. Follow for women's health without the hype.
+
+**Sources:** Pes GM, … Olshansky SJ, "A new blue zone? exceptional late-life survival in Bolotana, Sardinia," Frontiers in Aging 2026 (DOI 10.3389/fragi.2026.1951042), via News-Medical (Oct 27, 2026: 2021–2025 civil and parish records; women's conditional survival 70→100 = 13.83% vs Italy 3.54%, Sardinia 4.43%; men 4.92%, "highly uncertain"; small population; 2015–2019 window much lower, 1.46%; authors "could not establish whether genetics, lifestyle, social connections or health care explained the findings") and UIC on Newswise (walkability, locally grown food, close families offered as "clues worth further investigation"; funded by National Geographic). Period estimates, not a followed group: never say living there makes you live longer.
+
+---
+
+## cold-air-nose
+**Topic:** Mass Eye and Ear (2022) nasal-vesicle study and Yale (PNAS) mouse-cell study: does cold weather make you catch a cold? (Myth or Fact) · **Length:** about 20 seconds
+
+> Can cold weather give you a cold? Kind of. Cold air alone can't, you still need a virus. But when researchers had people breathe chilly air, the inside of their nose cooled about five degrees Celsius, and the nose's virus-fighting particles worked about half as well. It's early lab work, so think clue, not proof. Follow for the next myth on trial.
+
+**Sources:** Benjamin Bleier (Mass Eye and Ear), interview on PBS NewsHour (Jan 14, 2023: healthy volunteers at room temperature then ~40°F; nasal temperature drop of ~5°C / 9°F; vesicle immune functions down "by about half"; "we only measured really this one drop"); Euronews fact check (Feb 21, 2024: "it's not the cold alone that makes us sick... people would still need to come into contact with a virus"); Foxman, Iwasaki et al., PNAS, via Yale School of Medicine (rhinovirus innate immune response impaired at 33°C vs 37°C in mouse airway cells). No prevention claims.
+
+---
+
 ## carnitine-inflamed-mice
 **Topic:** Yale School of Medicine study in Cell: L-carnitine (red meat, fitness supplements) and the pyrin inflammasome in already-inflamed mice (Hype Check) · **Length:** about 20 seconds
 

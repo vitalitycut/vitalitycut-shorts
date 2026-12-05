@@ -1,0 +1,11 @@
+{"tag":"MYTH OR FACT · COLD AIR & COLDS","series":"Myth or Fact","seed":3157,"format":"quick-explainer",
+ "bg_top":"#0A1230","bg_bottom":"#03050F","fg":"#EEF6FF","accent":"#6FE3FF","muted":"#A9B6CC","chip_fg":"#04202A",
+ "particles":"orbs","particle":"#6FE3FF","chord":[49.0,73.42,92.5,110.0],
+ "beats":[
+  {"label":"","text":"**Cold weather** gives you a **cold?** Half true.","dur":2.8},
+  {"label":"The myth part","text":"Cold air alone can't do it. You still have to catch a **virus.**","dur":3.8},
+  {"label":"The fact part","text":"Breathing air near **40°F** cooled the inside of the nose by about **5°C.**","note":"Mass Eye and Ear study (2022), via PBS NewsHour","dur":4.2},
+  {"label":"What changed","text":"Tiny virus-fighting **vesicles** in the nose worked about **half** as well.","dur":3.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Lab tests of **one** chill, plus **mouse-cell** work at Yale. A clue, not proof cold makes you **sick.**","dur":5.2},
+  {"label":"","text":"Follow, the next myth takes the **stand** soon.","dur":2.8}
+ ]}
