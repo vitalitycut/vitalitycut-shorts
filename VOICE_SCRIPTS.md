@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## no-brain-no-gain
+**Topic:** University of Pennsylvania study in Neuron: SF1 neurons in the hypothalamus and endurance gains from treadmill training in mice (Stronger for Longer) · **Length:** about 20 seconds
+
+> Your workout might be training your brain too. Penn scientists found a group of brain cells in mice that stayed switched on for at least an hour after a treadmill run. When they blocked those cells, the mice's endurance stopped improving. But this is mouse work, so nobody knows yet if it's the same in people. Follow for the science behind your next workout.
+
+**Sources:** Kindel M, Post RJ, … Betley JN, "Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance," Neuron 2026 (DOI 10.1016/j.neuron.2025.12.033), via Penn Today (Feb 19, 2026: SF1 neurons active "for at least an hour"; blocking them made endurance gains plateau; "without the brain, the body cannot effectively get stronger with exercise"; preclinical, mechanism unknown), News-Medical (Feb 13, 2026: mice, treadmill, two weeks of daily exercise; silenced mice "showed no improvements in endurance") and ScienceDaily repost (Dec 3, 2026: "findings are still preclinical"). Mouse study: never say it's proven in humans; no effect sizes.
+
+---
+
+## achilles-fake-shot
+**Topic:** Inject trial in The BMJ: high-volume Achilles injections (with or without a steroid) vs a sham injection (Stronger for Longer) · **Length:** about 20 seconds
+
+> Got Achilles pain? A fake shot did about as well as the real ones. In an Australian trial of a hundred ninety-two adults, everyone did the same exercise program. After a year, neither injection clearly beat the sham. The steroid shot helped a little at six weeks, then did worse later. It's one trial, so talk it through with your clinician. Follow for more fitness fine print.
+
+**Sources:** Malliaras P, Connell D, … Haines TP, Inject trial, The BMJ 2026;395:e100807 (DOI 10.1136/bmj-2026-100807), via BMJ Group press release (Oct 28, 2026: 192 adults, mean age 49, Melbourne; sham vs high-volume saline + local anesthetic, with or without low-dose corticosteroid; same exercise program and advice for all; "no clear differences" at 12 months; steroid arm small benefit at 6 weeks but worse than no-steroid at 26 weeks; no serious trial-related adverse events; recruited mainly via social media; injectors not masked), News-Medical (Oct 28, 2026) and ScienceDaily (Dec 1, 2026). Editorial by John Orchard: a patient "should never be told that a corticosteroid will fix or cure a tendinopathy." Don't tell viewers to refuse treatment.
+
+---
+
 ## bolotana-women-100
 **Topic:** University of Sassari / UIC study in Frontiers in Aging: women in the Sardinian village of Bolotana and survival from 70 to 100 (Her Health) · **Length:** about 20 seconds
 
