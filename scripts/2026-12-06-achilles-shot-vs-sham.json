@@ -1,0 +1,13 @@
+{"tag":"STRONGER FOR LONGER · ACHILLES SHOT VS SHAM","series":"Stronger for Longer","seed":9461,"format":"x-vs-y",
+ "bg_top":"#230A12","bg_bottom":"#0A0306","fg":"#FFF3F5","accent":"#5EF0E0","muted":"#C9AEB5","chip_fg":"#03201D",
+ "particles":"fibers","particle":"#5EF0E0","chord":[38.89,58.27,77.78,103.83],
+ "beats":[
+  {"label":"","text":"Achilles pain? A **fake** shot did as **well.**","dur":3.2},
+  {"label":"The matchup","text":"Real injections vs a **sham.** **192** adults with long-lasting Achilles pain.","note":"Inject trial, The BMJ (Oct 2026)","dur":5.8},
+  {"label":"The shots","text":"Shot A: **saline** + local anesthetic. Shot B: the same, plus a **steroid.**","dur":5.6},
+  {"label":"Same for everyone","text":"All three groups got the same **exercise** program and **advice.**","dur":5.0},
+  {"label":"After 12 months","text":"No clear **difference** between either shot and the **sham.**","dur":5.0},
+  {"label":"The twist","text":"Steroid shot: a **small** edge at **6 weeks**, but worse than the no-steroid shot by **26 weeks.**","dur":6.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"**One** trial, mostly recruited via **social media**, and injectors weren't **blinded.** A strong hint, not the last word.","dur":6.6},
+  {"label":"","text":"Follow to keep moving on **evidence**, not hope.","dur":3.6}
+ ]}
