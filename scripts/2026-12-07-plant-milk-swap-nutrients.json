@@ -1,0 +1,12 @@
+{"tag":"MYTH OR FACT · PLANT MILK SWAPS","series":"Myth or Fact","seed":5821,"format":"myth-vs-fact",
+ "bg_top":"#1B1024","bg_bottom":"#070409","fg":"#FBF2F7","accent":"#FFB4E1","muted":"#BBA9B6","chip_fg":"#2A0B1F",
+ "particles":"fibers","particle":"#FFB4E1","chord":[41.2,61.74,77.78,92.5],
+ "beats":[
+  {"label":"","text":"Swapped **dairy** for **plant milk?** Myth or fact?","dur":3.0},
+  {"label":"The claim","text":"Plant milk is a **straight swap** for dairy, nutrient for **nutrient.**","dur":4.0},
+  {"label":"How they tested it","text":"A UK model swapped dairy for **unfortified** alternatives in the diets of **3,500+** people.","note":"Univ. of Surrey, Lancet Planetary Health 2026","dur":4.8},
+  {"label":"Verdict: myth","text":"Even modest swaps cut **iodine, calcium,** vitamin **B2** and **B12.**","dur":4.2},
+  {"label":"Iodine hit hardest","text":"Swapping 20 to 35% of dairy raised low iodine in women 19 to 49 from **32%** to **42%.**","dur":5.2},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"A **model** of UK diets, not blood tests. **Fortified** alternatives helped close the **gap.**","dur":5.4},
+  {"label":"","text":"Follow, and name the **rule** we should test next.","dur":3.0}
+ ]}

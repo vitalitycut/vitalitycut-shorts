@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## plant-milk-iodine
+**Topic:** University of Surrey / Queen's University Belfast modelling study in The Lancet Planetary Health: swapping dairy for unfortified plant-based alternatives and iodine, calcium, B2 and B12 (Myth or Fact / Food on Trial) · **Length:** about 20 seconds
+
+> Think oat milk is a straight swap for cow's milk? Not quite. A UK study modelled the diets of over thirty-five hundred people and swapped dairy for unfortified plant versions. Even small swaps cut iodine, calcium, B2 and B12. It's a model, not blood tests, and fortified versions helped. Follow for more food rules, tested.
+
+**Sources:** Nicol K, Nugent AP, Woodside JV, Hart KH, Bath SC, The Lancet Planetary Health 2026;10(9):101515 (DOI 10.1016/j.lanplh.2026.101515), via University of Surrey press release (Nov 4, 2026: "even modest replacements" led to "marked declines in all four micronutrients", iodine most sensitive; 20–35% replacement raised iodine inadequacy in women 19–49 from 32% to 42% and adolescent females 54% to 65%; NDNS data, 3,500+ people) and ScienceDaily (Dec 5, 2026: mandatory fortification of alternatives "prevents declines" in micronutrient intake). UK modelling study: never say plant milk causes deficiency; don't name brands (the study didn't). Not about "oat milk" specifically: keep "oat milk" as the everyday example in the hook only.
+
+---
+
+## walking-bones-enough
+**Topic:** Semmelweis University meta-analysis in Sports Medicine - Open: exercise type and bone-formation blood markers (Stronger for Longer) · **Length:** about 20 seconds
+
+> Is walking enough for your bones? A review of twenty-four studies found football and handball linked to up to forty-six percent rises in bone-building blood markers. Walking, jogging and gym weights didn't really move them. But those are markers, not bone density, so keep walking, and build up slowly. Follow for the fine print on fitness.
+
+**Sources:** Barna V, … Ferdinandy P, "High-Intensity Training Increases Osteocalcin Levels," Sports Medicine - Open 2026;12(1) (DOI 10.1186/s40798-026-00986-2), via Semmelweis University on EurekAlert (Aug 3, 2026: 24 studies, 1,238 healthy adults; football/handball up to 45–46% rises in bone-formation markers; low/moderate endurance like walking or jogging "no meaningful long-term effect"; resistance training no significant effect on markers; markers, not bone density; don't start strenuous exercise suddenly, people with osteoporosis or heart conditions should see a doctor first) and ScienceDaily (Nov 11, 2026). Never say walking or lifting is useless for bones.
+
+---
+
 ## no-brain-no-gain
 **Topic:** University of Pennsylvania study in Neuron: SF1 neurons in the hypothalamus and endurance gains from treadmill training in mice (Stronger for Longer) · **Length:** about 20 seconds
 
