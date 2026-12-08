@@ -1,0 +1,13 @@
+{"tag":"HYPE CHECK · GLUCOSAMINE & MEMORY","series":"Hype Check","seed":7273,"format":"3-things",
+ "bg_top":"#0C1A10","bg_bottom":"#030805","fg":"#F2F7F1","accent":"#C6A4FF","muted":"#A9BBA9","chip_fg":"#1E0F3A",
+ "particles":"orbs","particle":"#C6A4FF","chord":[43.65,65.41,87.31,103.83],
+ "beats":[
+  {"label":"","text":"Your **joint supplement** just got a **question mark.**","dur":3.0},
+  {"label":"Who looked","text":"**Univ. of Florida** checked health records, mice and **brain** tissue.","note":"Hawkinson et al., Nature Metabolism 2026","dur":4.6},
+  {"label":"Thing 1","text":"People with **mild memory problems** who took **glucosamine** were about **25%** more likely to progress to **dementia.**","dur":5.8},
+  {"label":"Thing 2","text":"In people who already had **dementia,** users had about **25%** higher **mortality** risk.","dur":4.8},
+  {"label":"Thing 3","text":"In **Alzheimer's-model** mice it raised brain **sugar-tagging** and worsened **memory.** Healthy mice: no change.","dur":5.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Records show a **link,** not a **cause.** No human **trial** has tested it yet.","dur":5.6},
+  {"label":"Before you stop","text":"The lead researcher says ask your **doctor** before **starting** or **stopping** a supplement.","dur":5.0},
+  {"label":"","text":"Follow, and we'll read the **fine print** for you.","dur":3.2}
+ ]}
