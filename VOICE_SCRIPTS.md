@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## glucosamine-question-mark
+**Topic:** University of Florida study in Nature Metabolism: glucosamine use, dementia progression and brain glycosylation (Hype Check) · **Length:** about 20 seconds
+
+> Take glucosamine for your joints? Here's a new question mark. Florida researchers found people with mild memory problems who used it were about twenty-five percent more likely to progress to dementia. That's a link in health records, not proof, and no trial has tested it. So don't panic, just ask your doctor before starting or stopping. Follow for the fine print on supplements.
+
+**Sources:** Hawkinson TR, … Sun RC, "Hyperglycosylation is a metabolic driver of Alzheimer's disease," Nature Metabolism 2026;8:1410-1425 (DOI 10.1038/s42255-026-01538-4), via UF Health on ScienceDaily (Dec 4, 2026: MCI users "25% more likely to progress to dementia"; ~25% higher mortality in ADRD; "does not establish that glucosamine directly causes dementia progression"), Sci.News (Oct 5, 2026: ~8% of patients used it; harm in Alzheimer's-model mice, not healthy mice) and Fox News Health (Oct 5, 2026: Sun advises "consulting with a doctor before starting or stopping a supplement"; study doesn't suggest risk for joint-health use). Never say glucosamine causes dementia.
+
+---
+
+## midlife-not-just-hormones
+**Topic:** Monash University study in Climacteric: wellbeing of Australian midlife women, 2013-14 vs 2023-24 (Her Health) · **Length:** about 20 seconds
+
+> Feeling flat in your forties? It might not be your hormones. A Monash study compared over nine thousand women surveyed ten years apart. Before perimenopause, moderate-to-severe depressive symptoms jumped from twelve percent to thirty. Those were two different groups, so it's a trend, not a cause. If it's you, it's worth a chat with someone. Follow for women's health without the hype.
+
+**Sources:** Monash University Women's Health Research Program (Prof. Susan Davis), Climacteric, Dec 2026, via The Medical Republic (Dec 2, 2026: 9,000+ women aged 40-65; MWHS 2013-14 vs AMY 2023-24; premenopausal moderate-to-severe depressive symptoms 12.2% -> 30.3%; decline persisted after adjusting for employment and housing insecurity, unlike other menopausal stages; Davis: "There is more to the story than hormonal changes alone"). Australian surveys; don't generalize to all countries as fact.
+
+---
+
 ## plant-milk-iodine
 **Topic:** University of Surrey / Queen's University Belfast modelling study in The Lancet Planetary Health: swapping dairy for unfortified plant-based alternatives and iodine, calcium, B2 and B12 (Myth or Fact / Food on Trial) · **Length:** about 20 seconds
 
