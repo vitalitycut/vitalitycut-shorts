@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## tea-berries-heart
+**Topic:** King's College London / TwinsUK study in BMC Medicine: polyphenol-rich diets and predicted heart risk over about 11 years (Food on Trial) · **Length:** about 20 seconds
+
+> Tea, coffee, berries, a bit of dark chocolate. Turns out they share something. A King's College London study followed over thirty-one hundred UK adults for about eleven years. People who ate more of these polyphenol-rich foods had lower predicted heart risk. It's observational, so it can't prove the foods did it. Follow, and tell us what's in your mug.
+
+**Sources:** Li Y, … Rodriguez-Mateos A, BMC Medicine 2025 (DOI 10.1186/s12916-025-04481-5), via King's College London news (Nov 27, 2025: 3,100+ TwinsUK adults, polyphenol score of 20 foods incl. tea, coffee, berries, cocoa, nuts, whole grains, olive oil; "lower predicted cardiovascular disease (CVD) risk"; need for intervention studies) and Medical News Today (Dec 15, 2025: "Because this is an observational study, we cannot say polyphenols cause these differences"; 11-year follow-up; urine metabolites in ~200 people). Say "predicted heart risk", never "prevents heart disease".
+
+---
+
+## night-owl-work-years
+**Topic:** University of Oulu study in Occupational & Environmental Medicine: evening chronotype and disability pensions over 12 years (Body Clock) · **Length:** about 20 seconds
+
+> Are you a night owl? Finnish researchers asked over fifty-six hundred people at age forty-six, then followed them for twelve years. Evening types were about seventy percent more likely to end up on a disability pension. But once health habits were factored in, that gap mostly faded, and it can't prove cause. Follow if your best hours start after dark.
+
+**Sources:** Räihä et al., Occupational & Environmental Medicine 2026 (DOI 10.1136/oemed-2026-110995), via BMJ Group (Sep 29, 2026: 5,679 people from the Northern Finland Birth Cohort 1966, chronotype at 46, "1.7 fold elevated risk", held after education and occupation, "no firm conclusions can be drawn about cause and effect") and ScienceAlert (Oct 6, 2026: association weakened and became non-significant after adjusting for self-rated health, BMI, smoking, alcohol and activity; only 21 evening-type men got a pension). Don't say being a night owl causes disability.
+
+---
+
 ## glucosamine-question-mark
 **Topic:** University of Florida study in Nature Metabolism: glucosamine use, dementia progression and brain glycosylation (Hype Check) · **Length:** about 20 seconds
 

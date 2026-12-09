@@ -1,0 +1,11 @@
+{"tag":"FOOD ON TRIAL · TEA, BERRIES & YOUR HEART","series":"Food on Trial","seed":5521,"format":"what-happens-when",
+ "bg_top":"#1C120E","bg_bottom":"#080403","fg":"#F7F1EC","accent":"#8FA8FF","muted":"#BFAEA4","chip_fg":"#0B1440",
+ "particles":"fibers","particle":"#8FA8FF","chord":[49.0,73.42,98.0,123.47],
+ "beats":[
+  {"label":"","text":"What happens when **tea** and **berries** add up?","dur":3.0},
+  {"label":"Who was tracked","text":"**3,100+** UK adults from the **TwinsUK** study, followed for about **11 years.**","note":"King's College London, BMC Medicine","dur":4.8},
+  {"label":"What showed up","text":"Those eating more **polyphenol-rich** foods had lower **predicted heart risk** over time.","dur":5.0},
+  {"label":"On the plate","text":"Think **tea,** coffee, **berries,** cocoa, nuts, whole grains and **olive oil.**","dur":4.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"**Observational:** it can't show polyphenols **caused** it. Diet trials still need to test it.","dur":5.4},
+  {"label":"","text":"Follow, and tell us which **pantry staple** goes on trial next.","dur":3.2}
+ ]}
