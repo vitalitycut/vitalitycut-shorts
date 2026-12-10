@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## chewable-fish-oil
+**Topic:** Wageningen University-led crossover trial in the European Journal of Lipid Science and Technology: chewable emulsion fish oil vs soft-gel capsule, single-dose omega-3 absorption (Hype Check) · **Length:** about 20 seconds
+
+> Taking fish oil? The form might matter. In a small trial, twelve healthy adults tried a chewable fish oil and a regular soft-gel, a week apart. The chewable was absorbed about twenty-five percent better over a day, with higher peaks. But that was one dose, and no health benefits were tested. Follow before your next supplement order.
+
+**Sources:** JanssenDuijghuijsen L, … Witkamp R, "A Chewable Emulsion Fish Oil Supplement Shows Superior Bioavailability … A Randomized Controlled Trial," European Journal of Lipid Science and Technology 2026;128(11) (DOI 10.1002/ejlt.70163), via Wiley on EurekAlert (Nov 18, 2026: crossover, single 1.1 g EPA+DHA dose, overall uptake 25% higher, peak EPA/DHA 50% higher, reached more quickly) and SciTechDaily (Nov 29, 2026: 12 adults aged 22–34, one-week washout, "only a single dose", longer studies needed to see if it means higher tissue levels or "greater health benefits"). Funding/product maker not stated in the coverage: name no brand, give no dose advice.
+
+---
+
+## salty-snacks-gut
+**Topic:** University of Gothenburg-led pooled Scandinavian birth-cohort study in Gut: food groups in childhood and the teen years and later inflammatory bowel disease (Food on Trial) · **Length:** about 20 seconds
+
+> Salty snacks as a teen, and your gut years later? Nearly a hundred and twelve thousand Scandinavians were tracked for over a decade. The biggest teen snackers had about a thirty-two percent higher risk of bowel disease. Still, only about six hundred fifty got it, and it's a link, not proof. Follow and vote on the next snack we test.
+
+**Sources:** Guo A, et al., "Food group intake during childhood and adolescence and risk of IBD: a pooled study of three Scandinavian birth cohorts," Gut 2026 (DOI 10.1136/gutjnl-2026-339600), via News-Medical (Nov 23, 2026: 111,999 participants from MoBa, DNBC and ABIS; 653 IBD cases over 12–17 years; high vs low teen salty-snack intake "32% heightened risk of any IBD", 51% for ulcerative colitis; teen fruit linked to 64% lower Crohn's risk) and the BMJ Group release on Scimex (Nov 24, 2026: "Observational study"; "no conclusions can be drawn about cause and effect"; no adjustment for later physical activity or antibiotics). Say "inflammatory bowel disease" or "bowel disease", never "causes"; aimed at adults looking back, not at teens.
+
+---
+
 ## tea-berries-heart
 **Topic:** King's College London / TwinsUK study in BMC Medicine: polyphenol-rich diets and predicted heart risk over about 11 years (Food on Trial) · **Length:** about 20 seconds
 
