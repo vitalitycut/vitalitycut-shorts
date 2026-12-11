@@ -1,0 +1,12 @@
+{"tag":"BODY CLOCK · CHASING A SLEEP SCORE","series":"Body Clock","seed":6648,"format":"myth-vs-fact",
+ "bg_top":"#101722","bg_bottom":"#04070B","fg":"#F1F6F9","accent":"#7CF5B0","muted":"#A7B4BE","chip_fg":"#06281A",
+ "particles":"orbs","particle":"#7CF5B0","chord":[46.25,69.3,92.5,110.0],
+ "beats":[
+  {"label":"","text":"Checking your **sleep score** every morning?","dur":3.0},
+  {"label":"The belief","text":"A higher **score** means better **sleep,** so chase the **perfect** number.","dur":4.2},
+  {"label":"What sleep doctors saw","text":"Some patients planned their **whole day** around the tracker. A researcher named it **orthosomnia.**","note":"Baron et al., J Clin Sleep Med 2017","dur":5.2},
+  {"label":"Verdict: mostly myth","text":"Trackers **don't improve** sleep on their own, and **worry** about sleep can keep you **awake.**","note":"Univ. of Utah Health; Univ. of Cambridge","dur":5.0},
+  {"label":"Try this instead","text":"Read **1–2 week trends,** not one night. Score stressing you out? Take a **break.**","dur":4.6},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Orthosomnia comes from **case reports** and small surveys. It's **not** an official diagnosis.","dur":5.0},
+  {"label":"","text":"Follow for one **Body Clock** habit at a time, minus the **stress.**","dur":3.2}
+ ]}
