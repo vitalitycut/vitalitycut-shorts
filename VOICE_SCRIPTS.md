@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## workout-or-nap
+**Topic:** McGill University lab study in PNAS: after a sleepless night, 20 minutes of cycling vs a 90-minute nap vs neither, and memory three days later (Body Clock) · **Length:** about 20 seconds
+
+> Pulled an all-nighter? A nap helps, but so might a bike ride. McGill researchers kept fifty-four young adults awake for thirty hours. Twenty minutes of cycling helped them remember new photos about as well as a ninety-minute nap. It was one lab study, and exercise isn't a swap for actual sleep. Follow for more on your body clock.
+
+**Sources:** Lotlikar MS, … Roig M, "Protecting episodic memory after sleep loss: Similar benefits of exercise and naps via distinct neural contributions," PNAS 2026 (DOI 10.1073/pnas.2528246123), via McGill University on ScienceDaily (Dec 5, 2026: 54 healthy young adults, 30 hours awake, both groups "recalled significantly more images than the control group", ~22% higher; researchers "caution that physical activity is not a substitute for adequate sleep") and Nautilus (Aug 25, 2026: ages 18–35; control sat on the bike without pedaling; tested three days later). Healthy young adults after one night only; don't extend it to shift workers as fact.
+
+---
+
+## sleep-score-break
+**Topic:** Orthosomnia, the stress of chasing a perfect sleep-tracker score (Body Clock / wellness tech) · **Length:** about 20 seconds
+
+> Does a bad sleep score ruin your morning? Sleep researchers have a name for that: orthosomnia, when chasing perfect tracker numbers starts stressing you out. The trackers themselves don't improve sleep. Look at a week or two of trends instead, or take a short break. It's a proposed label from small studies, not a diagnosis. Follow for calmer sleep habits.
+
+**Sources:** University of Utah Health, The Scope (Sep 2026, interview with Kelly Glazer Baron, who coined the term: "the trackers themselves do not improve your sleep"; look over "a one- or two-week period"; "Give it a week or two" off the device); Sleep Foundation, "Orthosomnia" (updated Oct 13, 2026: "the proposed term", "not a recognized medical disorder", based on "case studies of small numbers of individuals"); Baron KG et al., J Clin Sleep Med 2017;13(2):351–354. Don't say trackers cause insomnia.
+
+---
+
 ## chewable-fish-oil
 **Topic:** Wageningen University-led crossover trial in the European Journal of Lipid Science and Technology: chewable emulsion fish oil vs soft-gel capsule, single-dose omega-3 absorption (Hype Check) · **Length:** about 20 seconds
 
