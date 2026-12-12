@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## knee-arthritis-what-helps
+**Topic:** PLOS One network meta-analysis of 139 trials: which non-drug treatments help knee osteoarthritis most (Stronger for Longer) · **Length:** about 20 seconds
+
+> Achy, arthritic knees? Here's what the trials favor. One review pooled a hundred thirty-nine trials with nearly ten thousand people. Knee braces, warm-water therapy and exercise came out on top. Therapeutic ultrasound ranked lowest. Many of those trials were small, so the ranking isn't precise. Ask your doctor what fits your knees. Follow for habits that keep you moving.
+
+**Sources:** Chen X, Fan Y, Tu H, Luo Y, "Clinical efficacy of different therapeutic options for knee osteoarthritis: A network meta-analysis based on randomized clinical trials," PLOS One 2025;20(6):e0324864 (DOI 10.1371/journal.pone.0324864), via Scimex (Jun 19, 2025 release: braces, hydrotherapy and exercise best; hydrotherapy "particularly effective at easing pain"; small samples and varied durations "may limit the precision of the rankings"), News-Medical (Jun 19, 2025: "Knee braces came out on top across most categories"; ultrasound "consistently scored the lowest") and ScienceDaily (repost Dec 5, 2026: 139 trials, nearly 10,000 patients). No effect sizes in coverage, so give none. Note: a Feb 2026 review questioned how much exercise helps OA pain; don't call exercise a sure fix.
+
+---
+
+## cook-once-a-week
+**Topic:** Japanese JAGES cohort in J Epidemiol Community Health: cooking from scratch at least weekly and later dementia needing long-term care (Food on Trial) · **Length:** about 20 seconds
+
+> When did you last cook from scratch? Japanese researchers followed almost eleven thousand people over sixty-five for six years. Those who cooked at least once a week had about a quarter lower risk of dementia needing care. It's observational, so cooking may not be the cause. Follow and tell us the dish you'd cook first.
+
+**Sources:** Tani Y, Fujiwara T, Kondo K, "Home cooking, cooking skills and dementia requiring long-term care: a population-based cohort study in Japan," J Epidemiol Community Health 2026 (DOI 10.1136/jech-2025-225139), via BMJ Group on EurekAlert (Mar 24, 2026: 10,978 adults 65+, 6-year follow-up, 23% lower risk in men and 27% in women cooking from scratch at least weekly vs less; 67% lower among low-skill cooks; "Observational study"; "no firm conclusions can be drawn about cause and effect"; may not apply to other cultures), Medical News Today (Mar 28, 2026: "an association, not proof that cooking itself prevents dementia") and ScienceDaily (Dec 10, 2026). Say "linked to", never "prevents"; "about a quarter" covers 23–27%.
+
+---
+
 ## workout-or-nap
 **Topic:** McGill University lab study in PNAS: after a sleepless night, 20 minutes of cycling vs a 90-minute nap vs neither, and memory three days later (Body Clock) · **Length:** about 20 seconds
 
