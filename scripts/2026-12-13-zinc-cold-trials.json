@@ -1,0 +1,12 @@
+{"tag":"HYPE CHECK · ZINC VS A COLD","series":"Hype Check","seed":4419,"format":"x-vs-y",
+ "bg_top":"#0D1B2A","bg_bottom":"#03080D","fg":"#F1F5F9","accent":"#FF8C69","muted":"#A6B3C0","chip_fg":"#2B0E05",
+ "particles":"fibers","particle":"#FF8C69","chord":[36.71,55.0,69.3,82.41],
+ "beats":[
+  {"label":"","text":"**Zinc** at the first **sniffle?** The trials disagree.","dur":2.8},
+  {"label":"Zinc vs placebo: catching one","text":"Taken to **prevent** colds, zinc made little to **no difference.**","note":"Cochrane review, 34 trials, 2024","dur":4.0},
+  {"label":"Zinc vs placebo: once you're sick","text":"Colds may end about **2 days** sooner, but the evidence is **low certainty.**","dur":4.4},
+  {"label":"The trade-off","text":"More **side effects** with zinc, mostly odd **taste** and stomach upset.","dur":4.0},
+  {"label":"The other side","text":"Two researchers argue the right **lozenges** work better in **adults** than that review shows.","note":"Hemilä & Chalker, Frontiers in Medicine 2024","dur":4.6},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Trials varied a lot in **dose** and form. Ask a **pharmacist** or doctor before you stock up.","dur":4.6},
+  {"label":"","text":"Follow: one **cold-season** remedy on trial at a time.","dur":3.0}
+ ]}

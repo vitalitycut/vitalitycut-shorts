@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## zinc-first-sniffle
+**Topic:** Cochrane 2024 review of zinc for colds, plus the Hemilä & Chalker critique (Hype Check) · **Length:** about 20 seconds
+
+> Do you reach for zinc at the first sniffle? A big review of thirty-four trials found it probably won't stop you catching a cold. Once you're sick, colds may end about two days sooner, but the evidence is shaky, and odd taste and upset stomach were more common. Check with a pharmacist before you stock up. Follow before your next pharmacy run.
+
+**Sources:** Nault D et al., "Zinc for prevention and treatment of the common cold," Cochrane Database Syst Rev 2024;5:CD014914 (PMC11078591; cochrane.org plain-language summary, May 9, 2024): 34 RCTs, 8,526 participants; prevention RR 0.93 (0.85–1.01, low certainty), "may make little to no difference"; treatment MD −2.37 days (low certainty), "approximately two days", "we have little confidence in the evidence"; non-serious adverse events RR 1.34 (moderate certainty), "irregularities in taste and stomach upset were the most common". Hemilä H, Chalker E, Frontiers in Medicine 2024;11:1470004 argue lozenges in adults work better (37% shorter colds) than the review shows. No doses, no brand.
+
+---
+
+## why-colds-love-winter
+**Topic:** Why colds spike in winter: Yale rhinovirus temperature work and the Mass Eye and Ear nasal-vesicle study (Myth or Fact) · **Length:** about 20 seconds
+
+> Why do colds love winter? Cold air alone won't give you one; you still need a virus. But in one lab study, breathing near-freezing air cooled the front of the nose by about five degrees Celsius, and the nose's virus-fighting defenses dropped. Yale cell studies found a similar weak spot at cooler temperatures. These are lab clues, not proof. Follow for the next myth.
+
+**Sources:** Bleier (senior author) interview, PBS NewsHour, Jan 14, 2023 ("about 40 degrees Fahrenheit"; nasal temperature "drops by about five degrees Celsius"; vesicle immune functions down "by about half"); Mass General Advances, "A Line of Defense Hidden Inside the Nose," Jul 4, 2023 (J Allergy Clin Immunol; 4.4°C exposure, ~5°C drop in anterior nasal cavity; EVs down at least 40%, measured in tissue samples in vitro); Yale News, Jan 5, 2015 (Foxman, Iwasaki, PNAS: mouse airway cells, "innate immune response to the rhinovirus is impaired at the lower body temperature", 33°C vs 37°C, "conducted on mouse cells"). Overlaps the Dec 13 cold-weather Short; record it only if you want a voiced version.
+
+---
+
 ## knee-arthritis-what-helps
 **Topic:** PLOS One network meta-analysis of 139 trials: which non-drug treatments help knee osteoarthritis most (Stronger for Longer) · **Length:** about 20 seconds
 
