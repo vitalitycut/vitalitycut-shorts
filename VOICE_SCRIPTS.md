@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## fibermaxxing-go-slow
+**Topic:** The viral "fibermaxxing" trend: what the fiber evidence supports, and why a GI dietitian says ramp up slowly (Hype Check) · **Length:** about 20 seconds
+
+> Fibermaxxing all over your feed? Most of us really don't eat enough fiber. A big Lancet review linked about twenty-five to twenty-nine grams a day from food with fewer deaths and less heart disease. But a gut dietitian says go low and go slow: ramp up too fast and you get gas and bloating. Much of that evidence is observational. Follow before you try the next trend.
+
+**Sources:** Healio, "Amid viral 'fibermaxxing' craze, expert urges 'go low and go slow' to avoid gut trouble" (Dec 8, 2026; Kate Scarlata, RDN: "go low and go slow when they are increasing fiber"; fermentation can cause "gas… bloating, flatulence"; recommended ~25 g women, ~35 g men; most Americans average 15–17 g; caution for severe GI conditions, gastroparesis, IBD flares, strictures). University of Otago release on Reynolds A et al., The Lancet 2019 (Jan 11, 2019: 58 clinical trials and 185 prospective studies; "at least 25 to 29 grams of fibre from foods daily"; highest vs lowest fibre eaters had "a 15 to 30 per cent decrease in deaths and incidence of coronary heart disease, stroke, type 2 diabetes and colorectal cancer"). Say "linked to", not "prevents". No supplement doses.
+
+---
+
+## protein-shake-no-lifting
+**Topic:** Do protein supplements build muscle in healthy older adults without strength training? Two reviews say mostly no (Myth or Fact) · **Length:** about 20 seconds
+
+> Protein shake, but no lifting? A review of thirty-six trials in healthy older adults found extra protein didn't add lean muscle. A 2025 overview of thirty-three reviews agreed for healthy older people. People with long-term health conditions saw small gains, and in the first review most people already ate enough protein. Ask your doctor what you need. Follow for the next myth.
+
+**Sources:** Am J Clin Nutr 2018;108(5):1043–1059 (doi 10.1093/ajcn/nqy192; 36 studies, 1,682 nonfrail community-dwelling older adults; protein "does not lead to increases in lean body mass" and no "superior effects when added to resistance exercise training"; "Habitual protein intakes of most study participants were already sufficient"). Obasi AA et al., "Effects of supplemental protein in older people: an overview of meta-analyses," Age and Ageing 2025;54(12):afaf351 (33 reviews, 441 studies; "no increase in muscle mass, strength or physical performance" in healthy older people; "medium-certainty evidence of at least small increases" with long-term conditions; most included reviews rated critically low quality). Don't extend to young lifters or say protein is useless; no doses.
+
+---
+
 ## zinc-first-sniffle
 **Topic:** Cochrane 2024 review of zinc for colds, plus the Hemilä & Chalker critique (Hype Check) · **Length:** about 20 seconds
 
