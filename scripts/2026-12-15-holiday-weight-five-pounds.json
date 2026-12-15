@@ -1,0 +1,13 @@
+{"tag":"MYTH OR FACT · THE HOLIDAY 5 POUNDS","series":"Myth or Fact","seed":7759,"format":"quick-explainer",
+ "bg_top":"#07232B","bg_bottom":"#020B0F","fg":"#F3FAF8","accent":"#FFD23F","muted":"#9DB8BC","chip_fg":"#2B2000",
+ "particles":"orbs","particle":"#FFD23F","chord":[43.65,65.41,82.41,98.0],
+ "beats":[
+  {"label":"","text":"Everyone gains **five pounds** over the **holidays?**","dur":2.8},
+  {"label":"Someone checked","text":"Researchers **weighed** 195 adults before and after the **holidays.**","note":"New England Journal of Medicine, 2000","dur":4.2},
+  {"label":"On the scale","text":"The average gain was under **one pound.**","dur":3.4},
+  {"label":"The big gainers","text":"Fewer than **1 in 10** gained five pounds or more.","dur":3.8},
+  {"label":"In their heads","text":"People **believed** they had gained about **four times** more than they had.","dur":4.4},
+  {"label":"The catch","text":"On average, that small gain **wasn't lost** by spring or summer.","dur":4.2},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Mostly staff at **one** US campus, and an **average** isn't you. A 2017 review found small gains too.","dur":5.6},
+  {"label":"","text":"Follow, and send us a **holiday** health claim to **check.**","dur":3.2}
+ ]}

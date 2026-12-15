@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## creatine-no-gym
+**Topic:** Texas A&M 12-week creatine trial in adults 45 to 65, with and without exercise (Hype Check) · **Length:** about 20 seconds
+
+> Creatine without the gym? It's back in the headlines. In a twelve-week study of sixty-four healthy adults, people who skipped the exercise program still gained a little lean tissue and strength on creatine. But lean tissue includes water, the study was small, and the researchers say creatine can't replace exercise. Ask your doctor first. Follow before you buy the next tub.
+
+**Sources:** ScienceDaily / Texas A&M (Dec 13, 2026); Chun J, … Kreider RB, J Int Soc Sports Nutr 2026;23(sup1), DOI 10.1080/15502783.2026.2716273 (64 healthy adults aged 45–65; participants chose exercise + diet or neither, then were randomized to creatine or placebo within each arm; non-exercise creatine group gained about 2.4 lb lean tissue plus leg and bench press strength; "the results do not suggest that creatine can replace exercise"; "relatively small group of healthy adults over a limited period"). Read via the ScienceDaily release, not the full paper. Don't say "muscle" for the lean-tissue gain; no doses.
+
+---
+
+## bright-days-better-nights
+**Topic:** University of Manchester wearable-light study: daytime light and sleep timing (Body Clock) · **Length:** about 20 seconds
+
+> Want better sleep tonight? Look at your daylight. Researchers had eighty-nine adults wear light sensors and track their sleep. People who got more bright light during the day tended to fall asleep and wake up earlier. Steadier light routines went with healthier sleep timing too. It's a link, not proof. Follow for your next body clock experiment.
+
+**Sources:** ScienceDaily / University of Manchester (Dec 14, 2026); Akgun SG, … Lucas RJ, Didikoglu A, npj Biological Timing and Sleep 2026;3(1), DOI 10.1038/s44323-026-00087-z (89 adults, 500+ days of data, wearable melanopic light sensors, sleep trackers and diaries; observational). Read via the ScienceDaily release, not the full paper. Say "tended to" and "link"; never "will fix your sleep".
+
+---
+
 ## fibermaxxing-go-slow
 **Topic:** The viral "fibermaxxing" trend: what the fiber evidence supports, and why a GI dietitian says ramp up slowly (Hype Check) · **Length:** about 20 seconds
 
