@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## stairs-count-too
+**Topic:** BMJ Group release on 1–2 minute bursts of everyday vigorous activity and dementia risk (Stronger for Longer) · **Length:** about 20 seconds
+
+> Took the stairs fast today? That might count for more than you think. Researchers tracked middle-aged adults who said they don't work out. Those who got about two minutes a day of hard everyday effort, in short bursts, had a lower risk of dementia. It's a link, not proof, and it doesn't replace real exercise. Follow for small habits with evidence behind them.
+
+**Sources:** BMJ Group release via EurekAlert and bmjgroup.com (Dec 8, 2026); News-Medical (Dec 8, 2026); Hong C et al., Br J Sports Med 2026, DOI 10.1136/bjsports-2026-111776 (UK Biobank, self-reported non-exercisers, average age 63, 7-day activity trackers, average 7-year follow-up, 280 dementia cases; about 2 min/day in bouts of up to 1 min linked to a 28% lower risk). Observational; early undiagnosed dementia could itself reduce activity; the authors say it's not "a replacement for structured exercise". Read via the releases, not the full paper. Don't quote a sample size: the release says 103,684, but its own "18,047 (57%) were women" implies about 31,700. Don't say "prevents".
+
+---
+
+## fish-and-mood
+**Topic:** George Mason scoping review of fish, poultry, red meat and mood (Food on Trial) · **Length:** about 20 seconds
+
+> Fish, chicken or beef: does your dinner affect your mood? A new review looked at twenty-two studies. Fish had the most consistent link with lower depression risk. Chicken was neutral or slightly better, and red meat was mixed. But many of these studies can't tell which came first, the diet or the mood. So don't change dinner just for that. Follow and pick the next food on trial.
+
+**Sources:** ScienceDaily / George Mason University (Dec 15, 2026); Technology Networks; Sci.News; Park EO, De Jonge L, Lawrence G, Binks M, Nutrition & Diabetes 2026, DOI 10.1038/s41387-026-00475-1 (scoping review, 22 studies; "the evidence does not support eating more meat or cutting it out for the sake of mental health"). The viral "17% lower risk" comes from one analysis inside the review, not a pooled result, so it's left out. Full paper and its funding statement not read. Never say fish treats or prevents depression.
+
+---
+
 ## creatine-no-gym
 **Topic:** Texas A&M 12-week creatine trial in adults 45 to 65, with and without exercise (Hype Check) · **Length:** about 20 seconds
 
