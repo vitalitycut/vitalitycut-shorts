@@ -3,9 +3,9 @@
  "particles":"fibers","particle":"#FF9B85","chord":[51.91,77.78,98.0,116.54],
  "beats":[
   {"label":"","text":"What a **walk** does after a big meal.","dur":2.8},
-  {"label":"How it was tested","text":"Healthy adults had a **sugary drink,** then either rested or **walked 10 minutes** right away.","note":"Hashimoto et al., Scientific Reports 2025","dur":5.0},
+  {"label":"How it was tested","text":"Healthy adults had a **sugary drink,** then either rested or **walked** **10** **minutes** right away.","note":"Hashimoto et al., Scientific Reports 2025","dur":5.0},
   {"label":"Next two hours","text":"With the walk, blood sugar **peaked lower** than it did with rest.","dur":4.0},
   {"label":"The pace","text":"A **comfortable stroll,** about 2.4 mph. No sweat needed.","dur":3.6},
-  {"label":"Reality check","label_bg":"#F2C14E","text":"Only **12 young adults,** and a drink, **not a feast.** A walk doesn't replace **treatment.**","dur":5.2},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Only **12 young adults,** and a drink, **not** **a** **feast.** A walk doesn't replace **treatment.**","dur":5.2},
   {"label":"","text":"Follow for small **moves** worth keeping as you **age.**","dur":3.2}
  ]}
