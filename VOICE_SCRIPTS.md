@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## retirement-and-recall
+**Topic:** IIASA study of 25,876 Europeans: retirement and word recall depend on the career before it (Stronger for Longer) · **Length:** about 20 seconds
+
+> Does retiring dull your memory? It may depend on the job you leave. A study of nearly twenty-six thousand Europeans used a word recall test. Men from full-time, less complex jobs remembered fewer words after retiring. Women from complex full-time careers improved slightly, and many groups showed no clear change. It's one memory test, not a dementia result. Follow for more on aging well.
+
+**Sources:** EurekAlert / IIASA (Dec 14, 2026); StudyFinds (Dec 16, 2026); Arnhold T, The European Journal of Health Economics 2026, DOI 10.1007/s10198-026-02023-1 (25,876 adults aged 50–70, survey data 2004–2022; pension-eligibility age used as a natural experiment, so results apply to people whose retirement was tied to that age). Read via the release and coverage, not the full paper. StudyFinds also reports a gain for men with mostly part-time careers, but it weakened when Germany or Switzerland was dropped, so it's left out. Don't say retirement "causes memory loss" in general or "dementia".
+
+---
+
+## protein-chips-health-halo
+**Topic:** Protein-fortified snacks: what Stanford experts and a 49-trial review say about protein and muscle (Hype Check) · **Length:** about 20 seconds
+
+> Protein chips. Protein pastries. Even protein water. Do you need them? A Stanford expert calls protein a health halo, and says the biggest thing that stops muscle loss is strength training. A review of forty-nine trials in people who were lifting found extra protein added only a little more muscle. Needs vary, so ask your doctor. Follow before you pay extra for the label.
+
+**Sources:** ScienceDaily / Stanford Medicine (Dec 14, 2026; expert commentary, not a study; Marily Oppezzo: "The biggest thing that stops muscle loss is strength training"); Morton RW et al., Br J Sports Med (PMC5867436: 49 trials, 1,863 participants, all doing resistance training; protein added about 0.30 kg of fat-free mass; no further gains beyond about 1.6 g/kg/day total). Every trial in the review included lifting, so it did not test protein without it; say "on top of lifting" and never "protein does nothing without lifting". The review's senior author reported National Dairy Council support. Overlaps with protein-shake-no-lifting; use only one of the two in a month.
+
+---
+
 ## stairs-count-too
 **Topic:** BMJ Group release on 1–2 minute bursts of everyday vigorous activity and dementia risk (Stronger for Longer) · **Length:** about 20 seconds
 
