@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## first-sips-thirst
+**Topic:** Seoul National University study in Neuron: swallowing eases thirst before water reaches your body (Myth or Fact) · **Length:** about 20 seconds
+
+> Ever notice how a few sips kill your thirst almost instantly? The water hasn't even reached your blood yet. In a new study, people said four small swallows eased thirst better than holding water in their mouths. In mice, swallowing itself quieted thirst cells in the brain. Human brains may work differently. Follow for the next body myth.
+
+**Sources:** EurekAlert / Cell Press (Dec 17, 2026); Kim M, … Kim SY, "A pharynx-to-forebrain circuit transforms swallowing into rapid thirst satiation", Neuron 2026, DOI 10.1016/j.neuron.2026.10.025 (brain work done in mice; a companion human experiment compared four small sips with holding water in the mouth; the release doesn't give the number of people; author: "it is unclear whether thirst satiation occurs through the same pathways in mice and humans"). Read via the release, not the full paper. Don't say "you're hydrated after a few sips" or tell anyone how much to drink.
+
+---
+
+## smartwatch-gift-guilt
+**Topic:** Nottingham Trent University interviews with 30 Fitbit users: when tracker targets bring guilt (Hype Check) · **Length:** about 20 seconds
+
+> Getting a smartwatch this Christmas? Decide now who's in charge. Researchers interviewed thirty Fitbit users. Some followed every target and described pressure and guilt. Others treated it as a tool, and were generally less negatively affected. It's a small study, but the lead researcher says missing a target doesn't mean you've failed. Follow before you strap on the next trend.
+
+**Sources:** EurekAlert / Nottingham Trent University (Dec 17, 2026); Bakr S et al., "Agency in wearable self-tracker use: a post-humanist, practice theory perspective", Critical Public Health 2026, DOI 10.1080/09581596.2026.2770314 (30 Fitbit users interviewed plus their device data; qualitative; three patterns of use; "Missing a target doesn't mean you've failed"). Read via the release, not the full paper. Most useful before Dec 25. Close to the Dec 17 sleep-score video, so leave at least a week before making a text video on it. Don't say trackers "cause" anxiety.
+
+---
+
 ## retirement-and-recall
 **Topic:** IIASA study of 25,876 Europeans: retirement and word recall depend on the career before it (Stronger for Longer) · **Length:** about 20 seconds
 
