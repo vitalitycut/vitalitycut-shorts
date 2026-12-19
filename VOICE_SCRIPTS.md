@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## coffee-counts-as-water
+**Topic:** Does coffee dehydrate you? A 50-man trial and a 16-study review (Food on Trial) · **Length:** about 20 seconds
+
+> You've probably heard that coffee dehydrates you. So researchers had fifty regular coffee drinkers have four cups a day, then compared it with water. Their body water came out about the same. Caffeine can make you pee a bit more, but the drink mostly makes up for it. They were all men, and big doses can differ. Follow for the next food verdict.
+
+**Sources:** Killer SC, Blannin AK, Jeukendrup AE, PLOS ONE 2014, DOI 10.1371/journal.pone.0084154 (50 men used to 3–6 cups a day; 4 × 200 mL coffee vs water; total body water 51.5 vs 51.4 kg; urinary sodium was higher with coffee; funded by the Institute for Scientific Information on Coffee, one author employed by PepsiCo); Zhang Y et al., J Sci Med Sport 2015 (PMC4725310: 16 studies, median 300 mg caffeine, about 109 mL more urine, less effect with exercise, larger in women but from only 3 investigations); Mayo Clinic, "Caffeine: Is it dehydrating or not?" (Aug 19, 2025). Don't say coffee is "better than water": Mayo still calls water the best bet. Same topic as the Dec 19 text video, so use only one of the two in a month.
+
+---
+
+## pets-and-bad-days
+**Topic:** Open University (Netherlands) app study: pets, mood and stress (Myth or Fact) · **Length:** about 20 seconds
+
+> Does your pet melt your stress away? Not quite, according to a new study. Dog and cat owners got ten phone check-ins a day for five days. More time interacting with a pet went with better moods. But in stressful moments, it didn't cushion the bad feelings. It's a link, and fewer cat owners took part. Follow, and tell us your pet's name.
+
+**Sources:** ScienceDaily / Frontiers (Dec 17, 2026); Peeters S, Jacobs N, Hediger K, Eshuis J, Janssens M, Frontiers in Psychology 2026, DOI 10.3389/fpsyg.2026.1768288 (nearly 8,000 reports; the release doesn't give the number of people; "Interaction with either species did not act as a buffer for negative emotions"). Read via the release, not the full paper. Leave out the finding about stressed cat owners: the authors say it was inconsistent and should be treated with caution. Don't say pets "don't help" or are bad for you.
+
+---
+
 ## first-sips-thirst
 **Topic:** Seoul National University study in Neuron: swallowing eases thirst before water reaches your body (Myth or Fact) · **Length:** about 20 seconds
 

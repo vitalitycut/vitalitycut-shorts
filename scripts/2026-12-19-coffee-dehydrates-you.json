@@ -1,0 +1,12 @@
+{"tag":"FOOD ON TRIAL · DOES COFFEE DRY YOU OUT?","series":"Food on Trial","seed":7351,"format":"myth-vs-fact",
+ "bg_top":"#24160C","bg_bottom":"#0A0502","fg":"#FBF5EC","accent":"#A5E36B","muted":"#C4B5A4","chip_fg":"#12240A",
+ "particles":"orbs","particle":"#A5E36B","chord":[43.65,65.41,82.41,130.81],
+ "beats":[
+  {"label":"","text":"“**Coffee** **dehydrates** you.” Does it, though?","dur":2.8},
+  {"label":"The myth","text":"Every cup makes you **lose** more water than you **drink.**","dur":3.6},
+  {"label":"The fact","text":"50 men drank **4 cups a day** of coffee, or of water. Their **body water** came out about the **same.**","note":"Killer et al., PLOS ONE 2014","dur":5.4},
+  {"label":"The grain of truth","text":"Caffeine is a **mild diuretic.** In studies, it added about **half a cup** of urine.","note":"Review of 16 studies, Zhang et al., 2015","dur":5.0},
+  {"label":"Why it evens out","text":"Most research suggests the **water** in the drink **balances** that.","note":"Mayo Clinic","dur":3.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Those men were **regular** drinkers, and a **coffee-industry** group funded the trial. **Big doses** can differ.","dur":5.6},
+  {"label":"","text":"Follow for the next **verdict.** Sparkling water, maybe?","dur":3.0}
+ ]}
