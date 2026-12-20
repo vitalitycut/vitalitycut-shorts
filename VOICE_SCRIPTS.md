@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## knuckle-cracking-arthritis
+**Topic:** Does cracking your knuckles cause arthritis? A 215-person study (Myth or Fact) · **Length:** about 20 seconds
+
+> Somebody told you cracking your knuckles gives you arthritis, right? Researchers compared older adults with and without arthritis in their hands. Knuckle cracking was about as common in both groups, even for long-time crackers. One older study did link it to hand swelling and a weaker grip, so it's not a full all-clear. Follow, and tell us which family warning to check next.
+
+**Sources:** deWeber K, Olszewski M, Ortolano R, "Knuckle Cracking and Hand Osteoarthritis", J Am Board Fam Med 2011;24(2):169-174, DOI 10.3122/jabfm.2011.02.100156 (215 people aged 50-89 with right-hand X-rays; 135 with hand osteoarthritis, 80 without; cracking reported by 18.0% vs 23.2%, P=.361; years and frequency of cracking not associated; self-reported by questionnaire). Castellanos & Axelrod, Ann Rheum Dis 1990 (300 people over 45; more hand swelling and lower grip strength in crackers, same arthritis rate), read only as described in the 2011 paper. Covers osteoarthritis only. Don't say cracking is "proven safe", and don't use the "doctor who cracked one hand for 60 years" story: it wasn't verified. Evergreen, so also a strong January text video.
+
+---
+
+## voice-age-clock
+**Topic:** Trinity College Dublin "speech clock": AI estimates age from how you talk (Hype Check) · **Length:** about 20 seconds
+
+> Could your voice give away your age? Scientists trained an AI on speech from nearly three thousand Spanish speakers: the pauses, pitch, speed and word choice. When someone sounded older than they were, other markers of aging tended to look older too. But it was mostly one snapshot in time, and it isn't a test for dementia. Follow for tech claims with the hype turned down.
+
+**Sources:** ScienceDaily / Trinity College Dublin (Dec 18, 2026); Hernandez H, ... Ibanez A, Science Advances 2026, 12(40), DOI 10.1126/sciadv.aef9864 (2,928 Spanish speakers in Argentina, Chile, Colombia, Mexico and Peru, including people with cognitive impairment and dementia; larger "speech age gaps" went with brain-age and DNA-methylation clocks; authors say it isn't yet a diagnostic tool and needs follow-up over time and more languages). Read via the release, not the full paper; the release gives no accuracy figures or funding. Never frame it as a self-test.
+
+---
+
 ## coffee-counts-as-water
 **Topic:** Does coffee dehydrate you? A 50-man trial and a 16-study review (Food on Trial) · **Length:** about 20 seconds
 
