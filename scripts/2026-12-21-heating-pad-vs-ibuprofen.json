@@ -1,0 +1,11 @@
+{"tag":"HER HEALTH · HEAT VS PILLS FOR CRAMPS","series":"Her Health","seed":8423,"format":"x-vs-y",
+ "bg_top":"#0C2415","bg_bottom":"#030B06","fg":"#F4FAF3","accent":"#FF8F4A","muted":"#AEBFB1","chip_fg":"#331200",
+ "particles":"fibers","particle":"#FF8F4A","chord":[48.99,73.42,92.5,146.83],
+ "beats":[
+  {"label":"","text":"Period cramps: **heating pad** or **ibuprofen?**","dur":2.8},
+  {"label":"Head to head","text":"**147 students** used a heat patch or ibuprofen. Their pain scores came out **similar.**","note":"Navvabi Rigi et al., BMC Women's Health 2012","dur":4.8},
+  {"label":"The bigger picture","text":"A review of **57 trials** says heat **may** ease cramps about as well as pills like ibuprofen.","note":"Yuan et al., Frontiers in Medicine 2026","dur":5.0},
+  {"label":"Side effects","text":"Across **8** of those trials, **fewer** were reported with **heat.**","dur":3.4},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"You can **feel** a warm patch, so these trials are hard to **blind.** Better ones are needed, and heat can **burn** skin.","dur":5.4},
+  {"label":"","text":"Follow for **period** advice that's been **put to the test.**","dur":3.0}
+ ]}
