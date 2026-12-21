@@ -9,7 +9,7 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 ## reading-in-the-dark
 **Topic:** Does reading in dim light ruin your eyes? (Myth or Fact) · **Length:** about 20 seconds
 
-> Turn the light on, you'll ruin your eyes! Did you hear that growing up? Eye experts say there's no good evidence that reading in dim light does lasting damage. It can leave your eyes tired and dry, but that passes. For kids, researchers are still studying whether dim light plays a part in nearsightedness. Follow, and send us something your parents swore by.
+> Turn the light on, you'll ruin your eyes! Heard that growing up? Eye experts say there's no good evidence that reading in dim light does lasting damage. It can leave your eyes tired and dry, but that passes. For kids, researchers are still studying whether it plays a part in nearsightedness. Follow, and send us something your parents swore by.
 
 **Sources:** University of Utah Health, Moran Eye Center (Nov 2021, modified Jan 2025: "reading in dim light will not hurt your eyes"); The Star QuickCheck (Apr 16, 2026: "no scientific evidence that reading in dim light causes permanent damage"; temporary strain and dryness; dim light named as one of several possible myopia risk factors in children, citing a 2020 BMC Ophthalmology review and a 2026 SUNY hypothesis); ZEISS (Oct 2021; a lens company). The 2007 BMJ paper is cited by these pages but wasn't read. Keep the line about kids: it's the honest exception. Evergreen, so also a strong January text video.
 
@@ -18,7 +18,7 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 ## three-sleep-habits-brain
 **Topic:** University of Arizona study: three sleep habits and brain scans years later (Body Clock) · **Length:** about 20 seconds
 
-> Do you nap most days, or lie awake at night? Researchers asked over twenty-three thousand adults about sleep, then scanned their brains about nine years later. Sleeping too little, napping often and trouble sleeping were each linked to more of a marker of brain aging. It's a link, not proof, and short naps may still be fine. Follow for sleep news without the scare.
+> Do you nap most days, or lie awake at night? Researchers asked twenty-three thousand adults about sleep, then scanned their brains nine years later. Sleeping too little, napping often and trouble sleeping were each linked to a marker of brain aging. It's a link, not proof, and short naps may still be fine. Follow for sleep news without the scare.
 
 **Sources:** University of Arizona News (June 4, 2026; back in the news via ScienceDaily, Dec 20, 2026); Ally M, ... Raichlen D, Alexander G, Alzheimer's & Dementia, DOI 10.1002/alz.71457. Read via the university story, not the paper; it gives no effect sizes or funding. Sleep was self-reported once (2006-2010); the marker is white matter lesion volume. The headline habit is sleeping outside 7-9 hours, but the lesion link was seen under 7 hours, not in longer sleepers. Snoring and unintentional dozing weren't linked after adjustment. Never say these habits "cause" dementia or "age your brain".
 
