@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## grocery-bags-muscle
+**Topic:** Curtin University review: losing muscle with age and dementia risk (Stronger for Longer) · **Length:** about 22 seconds
+
+> Can you still carry every grocery bag in one trip? Your muscles may matter for more than lifting. Researchers pooled long-term studies and found people losing muscle and strength with age had about a forty-two percent higher dementia risk. It's a link, not proof that lifting protects your brain. Follow for strength habits that actually last.
+
+**Sources:** Curtin University media release (Sept 16, 2026; back in the news via ScienceDaily, Dec 21, 2026); Booranasuksakul U, ... Siervo M, "Sarcopenia, obesity, sarcopenic obesity and dementia risk: a systematic review and meta-analysis of cohort studies", International Journal of Food Sciences and Nutrition 2026;77(6):511, DOI 10.1080/09637486.2026.2722926. Read via the release and ScienceDaily, not the paper: no participant count, effect-size type or confidence intervals given. Over 80 studies reviewed. Sarcopenia = loss of muscle mass, strength and function. Obesity before 65 was linked to 9% higher risk, but obesity at 65+ to 17% lower; Siervo: "This does not mean people should gain weight as they get older." Leave the obesity figures out of the video. The grocery bags are an image, not something the study measured: never say carrying bags lowers dementia risk.
+
+---
+
+## holiday-feast-immune
+**Topic:** UCSF mouse study in Nature: a few days of high-fat food and later inflammation (Food on Trial) · **Length:** about 20 seconds
+
+> A few days of rich holiday food. Does your immune system remember? In mice, it seemed to. Scientists fed them high-fat food for just a few days, and weeks later an irritant made their skin flare up much more. But this was mice, and nobody has shown it in people yet. Follow, and name the next dish we put on trial.
+
+**Sources:** UCSF News (Oct 29, 2026, "Could a few bad dietary choices worsen your next immune response?"); ScienceDaily (Dec 17, 2026); paper in Nature, "Diet at disease onset determines tissue inflammatory memory", DOI 10.1038/s41586-026-11181-4 (Bapat S, Jiang Z et al.). Mouse study only; no mouse numbers or exact weeks given; the UCSF page says three days in one place and four in another, so say "a few days". Co-author Jiang: "The diet of a laboratory mouse doesn't map neatly onto what we eat." Don't say holiday food "damages" immunity or causes disease. Mouse/lab-only, so it counts toward the one-in-three-days limit if it becomes a text video.
+
+---
+
 ## reading-in-the-dark
 **Topic:** Does reading in dim light ruin your eyes? (Myth or Fact) · **Length:** about 20 seconds
 
