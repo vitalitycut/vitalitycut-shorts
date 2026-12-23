@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## fruit-top-diet-risk
+**Topic:** Global Burden of Disease diet study in The Lancet Public Health: too little fruit tops the diet-risk list (Food on Trial) · **Length:** about 21 seconds
+
+> What's the biggest thing missing from the world's diet? Not more protein. Fruit. A huge global analysis ranked too little fruit as the top diet risk, ahead of too much salt. Fewer than one in a hundred adults hit the study's fruit target. These are estimates from surveys and models, not proof for any one person. Follow, and pick the next food we put on trial.
+
+**Sources:** LiveNOW from FOX / FOX 7 Austin (Catherine Stoddard, Dec 21, 2026) and Medical News Today (Erika Watts, Dec 19, 2026), both covering a GBD 2023 analysis in The Lancet Public Health (Dec 15, 2026; article PIIS2468-2667(26)00254-9). Adults 25+, 204 countries, 1990-2023. Poor diet linked to 7.34 million deaths in 2023 (13.8% of adult deaths). Ranked by healthy years lost: low fruit (47.9 million), high sodium (38.3 million), low whole grains (31.7 million). Fruit reference 345 g/day; fewer than 1% met it. The researchers say the reference levels are not dietary recommendations, so never call 345 g a target to hit. Most diet-disease links were rated only 1-2 of 5 stars. The paper itself wasn't read (no authors or DOI in the coverage). Don't say fruit "prevents" any disease.
+
+---
+
+## hot-water-trend
+**Topic:** The viral "drink hot water" trend: what it can and can't do (Hype Check) · **Length:** about 20 seconds
+
+> A cup of hot water every morning. Life changing? Dietitians say there are no good human trials showing hot water melts fat, clears skin or detoxes you. Warm drinks can soothe a sore throat or a stuffy nose, and any water counts toward hydration. Just keep it warm, not boiling. Follow before you buy into the next trend.
+
+**Sources:** Lauren Ball (University of Queensland) and Emily Burch (Southern Cross University), The Conversation, republished by ScienceAlert (Feb 12, 2026): "no high-quality human trials" show hot water alone causes meaningful weight loss; warm fluids may ease sore throat and congestion symptoms but don't treat infection; no evidence for skin or detox claims; hot (not boiling) water is generally safe. Cleveland Clinic, Beth Czerwony RD (June 11, 2021): "little scientific research" supports hot water over other water; it counts toward hydration. The trend peaked on TikTok in early 2026 ("becoming Chinese"), so it's evergreen rather than breaking news. Don't mock the cultural tradition; the point is the claims, not the habit.
+
+---
+
 ## grocery-bags-muscle
 **Topic:** Curtin University review: losing muscle with age and dementia risk (Stronger for Longer) · **Length:** about 22 seconds
 

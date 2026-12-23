@@ -1,0 +1,13 @@
+{"tag":"BODY CLOCK · THE WARM SHOWER TRICK","series":"Body Clock","seed":5179,"format":"quick-explainer",
+ "bg_top":"#130F2C","bg_bottom":"#05040E","fg":"#F3F5FB","accent":"#4FD8E0","muted":"#A9AEC8","chip_fg":"#04262A",
+ "particles":"orbs","particle":"#4FD8E0","chord":[65.41,98.0,123.47,164.81],
+ "beats":[
+  {"label":"","text":"Your **warm shower** might be a **sleep tool.**","dur":2.8},
+  {"label":"The research","text":"Scientists screened over **5,000** studies on evening baths and showers, then **pooled** the best.","note":"Haghayegh et al., Sleep Medicine Reviews 2019","dur":4.4},
+  {"label":"The timing","text":"Warm water **1 to 2 hours** before bed was linked to falling asleep about **10 minutes** faster.","dur":4.6},
+  {"label":"The temperature","text":"About **104 to 109°F.** Warm, not **scalding.**","dur":3.2},
+  {"label":"Why it may work","text":"Warmth sends blood to your **hands and feet.** Your core sheds heat, and a **cooler core** is a cue for sleep.","dur":4.8},
+  {"label":"When to go","text":"Aim for **an hour or more** before lights out. That's what the research **best supports.**","note":"Dr. David Rosen, via Sleep Foundation","dur":3.6},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"The studies were **small** and **mixed**: baths, footbaths, one shower. A **nudge**, not a sleeping pill.","dur":5.0},
+  {"label":"","text":"Follow and tune your **body clock** one evening at a time.","dur":3.0}
+ ]}
