@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## mediterranean-plate-and-walk
+**Topic:** PREDIMED-Plus trial: a lighter Mediterranean diet plus brisk walking and diabetes risk (Stronger for Longer) · **Length:** about 22 seconds
+
+> A Mediterranean plate is good. A Mediterranean plate plus a brisk walk? A six-year Spanish trial followed nearly five thousand adults aged fifty-five to seventy-five. Eating a little less, moving more and getting coaching came with about thirty-one percent fewer new diabetes cases. Everyone started with metabolic syndrome, so results may differ for you. Follow for one longevity habit at a time.
+
+**Sources:** Harvard T.H. Chan School of Public Health news (Aug 25, 2025) and European Research Council news (Aug 26, 2025), both on Ruiz-Canela et al., Annals of Internal Medicine 2025, DOI 10.7326/ANNALS-25-00388; back in the news via ScienceDaily / Universidad de Navarra (Dec 23, 2026). 4,746 adults aged 55-75 with overweight or obesity and metabolic syndrome, no diabetes or heart disease at the start; 6 years. Intervention: Mediterranean diet with about 600 kcal/day fewer, brisk walking plus strength and balance training, and professional support; control: Mediterranean diet with no calorie target or exercise advice. 31% lower risk; about 3 fewer cases per 100 people (ScienceDaily: 9.5% vs 12%). Diabetes was a secondary outcome and diet adherence was self-reported. No confidence interval was read. The intervention bundled diet, exercise and coaching, so never credit the walk alone, and keep the framing on habits, not weight loss.
+
+---
+
+## menopause-moving-deep-sleep
+**Topic:** Menopause journal study: physical activity and deep sleep after menopause (Her Health) · **Length:** about 20 seconds
+
+> Moving more after menopause? Your deep sleep may notice. Researchers measured the sleep of two hundred fourteen women overnight in a sleep lab. After menopause, women who said they were more active spent more of the night in the deepest stage of sleep. It's one snapshot, and activity was self-reported, so it's a link, not proof. Follow for women's health research you can actually use.
+
+**Sources:** The Menopause Society release on EurekAlert (Dec 16, 2026; "Are physical activity and menopause associated with objective sleep parameters in women?", Menopause; the DOI as printed, 10.1097/GME.0000000000000002961, looks malformed, so check it before citing); Medical News Today (Corrie Pelc, Dec 21, 2026: secondary analysis of the EPISONO São Paulo sleep study; 88 premenopausal and 126 postmenopausal women; no link in premenopausal women; Dr. Jill Palko: "still an association, not proof"); Medical Daily (Ella Wynn, Dec 22, 2026: activity self-reported for the previous week; sleep measured with sensors in a sleep lab). No effect sizes, ages or authors were given in what was read. Formal tests found menopause stage didn't significantly change the link, so don't say exercise works "only" after menopause. Never say exercise treats insomnia or menopause symptoms.
+
+---
+
 ## fruit-top-diet-risk
 **Topic:** Global Burden of Disease diet study in The Lancet Public Health: too little fruit tops the diet-risk list (Food on Trial) · **Length:** about 21 seconds
 
