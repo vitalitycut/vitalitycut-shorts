@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## chair-stand-power
+**Topic:** Toledo Study for Healthy Aging: 30-second chair-stand power and mortality in adults 65+ (Stronger for Longer) · **Length:** about 22 seconds
+
+> How many times can you stand up from a chair in thirty seconds? A Spanish study followed nearly nineteen hundred adults over sixty-five. Those with low chair-stand power had a higher risk of dying over the next nine years. It's a link, not proof, so if your balance is shaky, have someone nearby. Follow for one strong habit at a time.
+
+**Sources:** EurekAlert release (May 11, 2026) on "Low relative sit-to-stand power is associated with history of falls and fractures, prospective hospitalization, and all-cause mortality in older adults from the Toledo study for healthy aging", Journal of Sport and Health Science, DOI 10.1016/j.jshs.2025.101080 (Garcia-Garcia, Alegre et al.). 1,876 adults 65+; 30-second sit-to-stand, arms crossed, converted to power per kg (low = under 2.53 W/kg men, 2.01 W/kg women); 9-year mortality follow-up. Low power: 57% higher mortality risk in men, 104% in women; women also 29% higher hospitalization risk. Observational; no CIs given in the release. Supporting: Harvard Health (Julie Corliss, Oct 1, 2025) on a different sit-to-rise floor test (4,282 people aged 46-75, about 12 years; European Journal of Preventive Cardiology 2025), which advises not doing such tests alone or with joint problems. Keep the two studies separate on screen, and don't say chair stands lengthen life.
+
+---
+
+## fiber-gut-acid-blood-pressure
+**Topic:** Monash preclinical study: fermentable fiber, gut acidity, the GPR65 sensor and blood pressure (Food on Trial) · **Length:** about 22 seconds
+
+> Beans, oats, lentils. Your blood pressure may be listening. Scientists at Monash University found that in lab animals, a week of high-fiber food made the gut more acidic, and immune cells that sense that acid helped calm the inflammation that pushes blood pressure up. It isn't proven in people yet. Follow, and pick the next food we put on trial.
+
+**Sources:** ScienceDaily (Dec 24, 2026, from Monash University) and SciTechDaily (Dec 13, 2026, Monash release); Medical Dialogues (Dec 1, 2026). Paper: Xie L ... Marques FZ, "Fermentable dietary fiber controls blood pressure by lowering large intestinal pH and activating the proton-sensing receptor GPR65", Nature Cardiovascular Research 2026;5(12):1489, DOI 10.1038/s44161-026-00914-3. Preclinical models (species not named in coverage); no animal numbers or effect sizes reported. Human support is only genetic association data. SciTechDaily: "Whether targeting the receptor could lower blood pressure in people remains to be tested in clinical trials." Counts as a lab-only topic and a blood-pressure topic. Beans, oats and lentils are examples of fiber foods, not what the study fed: don't say they lower blood pressure.
+
+---
+
 ## mediterranean-plate-and-walk
 **Topic:** PREDIMED-Plus trial: a lighter Mediterranean diet plus brisk walking and diabetes risk (Stronger for Longer) · **Length:** about 22 seconds
 

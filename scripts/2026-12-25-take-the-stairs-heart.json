@@ -1,0 +1,11 @@
+{"tag":"STRONGER FOR LONGER · STAIRS VS THE LIFT","series":"Stronger for Longer","seed":6302,"format":"what-happens-when",
+ "bg_top":"#1E0E18","bg_bottom":"#08040A","fg":"#F7F2F5","accent":"#FF6B8B","muted":"#BFA9B4","chip_fg":"#2A0712",
+ "particles":"fibers","particle":"#FF6B8B","chord":[73.42,110.0,146.83,185.0],
+ "beats":[
+  {"label":"","text":"\"Take the **stairs.**\" What happens if you **do?**","dur":2.8},
+  {"label":"The evidence","text":"Researchers pooled **9 studies** of over **480,000** adults, followed for a median of **14 years.**","note":"Paddock et al., Am J Cardiovasc Drugs 2026","dur":4.6},
+  {"label":"What they saw","text":"Stair climbers had a **39% lower** risk of dying from **heart disease**, and **24% lower** from any cause.","dur":5.0},
+  {"label":"How many flights","text":"One big study in the mix pointed to about **six flights** a day. The best dose is **still unclear.**","dur":4.6},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"These were **observational** studies, so it's a **link, not proof.** Sore knees or hips? Ask your **doctor** first.","dur":5.2},
+  {"label":"","text":"Follow, and make your next **flight** count.","dur":3.2}
+ ]}
