@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## naps-short-nights-brain
+**Topic:** University of Arizona study: sleep under 7 hours, frequent napping and sleeplessness linked to white matter lesions about nine years later (Body Clock) · **Length:** about 22 seconds
+
+> Frequent naps, short nights. Your brain scan may notice. A University of Arizona team followed more than twenty-three thousand middle-aged and older adults. About nine years after a sleep survey, people who slept under seven hours, napped often or struggled to sleep had more white matter lesions. It's a link, not proof. Follow for more on your body clock.
+
+**Sources:** ScienceDaily (Dec 20, 2026, from University of Arizona), "These 3 common sleep habits may be quietly aging your brain"; University of Arizona Graduate College repost of the UA release (June 4, 2026). Paper: Ally M, Raichlen DA, Alexander GE et al., Alzheimer's & Dementia 2026;22(5), DOI 10.1002/alz.71457. 23,000+ middle-aged and older adults from "a large biomedical database"; self-reported sleep 2006-2010, brain MRI about nine years later; outcome white matter hyperintensity volume. Linked after adjustment: duration outside 7-9 hours, frequent daytime napping, sleeplessness (snoring and daytime dozing dropped out). Follow-up: under 7 hours tied to more lesions; no greater effect seen for long sleepers. Limits: "does not establish that these sleep behaviors directly cause brain damage"; nap length and timing weren't recorded. Don't say naps damage the brain or give a nap length.
+
+---
+
+## sugar-rationing-first-1000-days
+**Topic:** UK sugar rationing (ended 1953) as a natural experiment: less sugar in the first 1,000 days and later anxiety and depression (Food on Trial) · **Length:** about 24 seconds
+
+> Britain rationed sugar until 1953. Researchers compared sixty-six thousand adults born just before and after it ended. Less sugar in the first thousand days of life was linked to about fourteen to seventeen percent lower risk of depression and anxiety decades later. It's a natural experiment, not proof sugar caused it. Follow and tell us the next food to put on trial.
+
+**Sources:** ScienceDaily (Dec 22, 2026, from Shanghai Jiao Tong University Journal Center), "Eating less sugar early in life may protect your mental health for decades". Paper: Dou X ... Lin H, Yang Y, General Psychiatry 2026;39(4), DOI 10.1002/gps3.70038. 66,223 UK Biobank participants; exposure estimated from birth date and the September 1953 end of rationing, not measured intake; overall 17% lower anxiety and 14% lower depression risk (about 24% and 21% for restriction from conception to about age two). Limits: "do not establish that consuming less sugar directly reduces the risk"; maternal nutrition and other factors unmeasured. Supporting, separate study: PsyPost (Eric W. Dolan, Oct 1, 2026) on Navratilova, Whetton, Geifman, Translational Psychiatry, DOI 10.1038/s41398-026-04376-w: 46,448 UK Biobank participants, 33% lower relative hazard of anxiety and 29% of depression in the longest-exposed group; the depression link was no longer significant after adjusting for adult sugar intake, and rationing changed whole diets, not just sugar. Keep the two studies' numbers separate on screen. Not aimed at parents of young children as advice; don't tell anyone how much sugar to give a baby.
+
+---
+
 ## chair-stand-power
 **Topic:** Toledo Study for Healthy Aging: 30-second chair-stand power and mortality in adults 65+ (Stronger for Longer) · **Length:** about 22 seconds
 
