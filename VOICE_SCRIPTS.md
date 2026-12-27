@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## muscle-loss-dementia-link
+**Topic:** Curtin University meta-analysis: sarcopenia (age-related loss of muscle mass and strength) and dementia risk (Stronger for Longer) · **Length:** about 22 seconds
+
+> Losing muscle as you age? Your brain may be affected too. Researchers pooled more than eighty studies. People with sarcopenia, the loss of muscle mass and strength that often comes with age, had about a forty-two percent higher risk of dementia. It's a link, not proof that losing muscle causes it. Follow for strength habits worth keeping.
+
+**Sources:** Curtin University release (Laura Thomas, Sept 16, 2026) and ScienceDaily (Dec 21, 2026, from Curtin), "Losing muscle as you age could signal a 42% higher risk of dementia"; The Healthy (Alex Vance, Sept 24, 2026). Paper: Booranasuksakul U ... Siervo M, "Sarcopenia, obesity, sarcopenic obesity and dementia risk: a systematic review and meta-analysis of cohort studies", International Journal of Food Sciences and Nutrition 2026;77(6):511, DOI 10.1080/09637486.2026.2722926. Curtin: "more than 80 studies"; The Healthy: 83 studies from 2005-2026, 14 on sarcopenia. No participant count or absolute risk given. Also found: midlife obesity 9% higher risk, obesity at 65+ 17% lower (Siervo: "This does not mean people should gain weight as they get older"); sarcopenic obesity not significant (only 4 studies). Cohort data, so observational. Strength-training and protein advice in The Healthy is the writer's, not the researchers'. Leave the obesity figures out of the video, and don't say strength training prevents dementia.
+
+---
+
+## spicy-food-ulcers
+**Topic:** Does spicy food cause stomach ulcers? (Food on Trial, myth check) · **Length:** about 21 seconds
+
+> Hot sauce gave you an ulcer? Probably not. Harvard Health says food has little or nothing to do with causing ulcers. The two big causes are an infection called H. pylori and painkillers like ibuprofen or aspirin. Spicy food can still set off heartburn, and stomach pain that keeps coming back is worth a doctor's visit. Follow, and tell us which food deserves a fair trial next.
+
+**Sources:** Robert H. Shmerling MD, Harvard Health Publishing, "Medical myths: Does food cause ulcers?" (updated April 24, 2026): "foods have little or nothing to do with ulcer development"; "the vast majority of peptic ulcers" come from H. pylori or NSAIDs such as ibuprofen or aspirin; spicy foods "may certainly provoke symptoms of GERD". University Hospitals Cleveland (Nov 7, 2025), gastroenterologist Rami Abbass MD: spicy food doesn't cause peptic ulcers; he says NSAIDs account for about 80-90% of the ulcers his team diagnoses and calls H. pylori less common, and most people with H. pylori never get ulcers. The two sources rank the causes differently, so don't say which is more common. Warning signs that need a doctor: recurring or worsening upper abdominal pain, black tarry stools, vomit like coffee grounds. Don't tell anyone to stop a prescribed medicine.
+
+---
+
 ## naps-short-nights-brain
 **Topic:** University of Arizona study: sleep under 7 hours, frequent napping and sleeplessness linked to white matter lesions about nine years later (Body Clock) · **Length:** about 22 seconds
 

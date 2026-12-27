@@ -1,0 +1,11 @@
+{"tag":"MYTH OR FACT · CARROTS AND NIGHT VISION","series":"Myth or Fact","seed":3817,"format":"myth-vs-fact",
+ "bg_top":"#0E1233","bg_bottom":"#04050F","fg":"#F4F5FB","accent":"#FF9F1C","muted":"#B9BCD6","chip_fg":"#2A1500",
+ "particles":"orbs","particle":"#FF9F1C","chord":[55.0,82.41,110.0,138.59],
+ "beats":[
+  {"label":"","text":"**Carrots** won't give you **night vision.**","dur":2.4},
+  {"label":"Where it started","text":"In **WWII**, Britain talked up **carrots** for its night pilots. Their real edge was **radar.**","note":"Smithsonian; Scientific American","dur":4.6},
+  {"label":"The grain of truth","text":"Carrots carry **beta-carotene**, which your body turns into **vitamin A**, a building block of **low-light** vision.","dur":4.4},
+  {"label":"The verdict","text":"Too little vitamin A can cause **night blindness.** Already getting enough? Extra carrots **won't sharpen** your sight.","note":"UT Austin; Scientific American","dur":4.4},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Deficiency is **real**: an estimated **250,000 to 500,000** children go blind from it each year. Well fed? Carrots are good food, **not a vision boost.**","dur":5.2},
+  {"label":"","text":"Follow, and drop the next **myth** you want busted.","dur":2.6}
+ ]}
