@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## salt-substitute-swap
+**Topic:** Salt substitutes: few Americans use them, and a large trial of people at high stroke risk (Food on Trial) · **Length:** about 24 seconds
+
+> Salt substitutes. Almost nobody uses them. A survey of thirty-seven thousand US adults found only about two and a half percent did by 2020. In a big trial of people at high stroke risk, those given a substitute had fewer strokes. They're high in potassium, so ask your doctor first if you have kidney problems. Follow, and tell us what goes on trial next.
+
+**Sources:** ScienceDaily (Dec 27, 2026, from the American Heart Association), "Hardly anyone uses this surprisingly simple way to lower blood pressure": preliminary research presented at AHA Hypertension Scientific Sessions 2025 (UT Southwestern lead author), NHANES 2003-March 2020, 37,080 adults; use peaked at 5.4% (2013-14) and fell to 2.5% (2017-March 2020); self-reported, amount not recorded, doesn't measure blood-pressure effects; people with kidney disease or on potassium-affecting medicines should consult a clinician before switching. ACC trial summary of SSaSS (Neal B et al., NEJM 2021, DOI 10.1056/NEJMoa2105675): 20,995 people with prior stroke or aged 60+ with high blood pressure, 4.74 years; stroke 29.14 vs 33.65 per 1,000 person-years (about 13% lower, calculated), major cardiovascular events and deaths also lower; no increase in serious hyperkalemia, but people with kidney disease or on potassium-sparing drugs were excluded. Don't say substitutes lower blood pressure for everyone or give a percentage on screen as a promise. Counts as a blood-pressure topic.
+
+---
+
+## exercise-afib-rhythm
+**Topic:** NEXAF trial: a year of structured exercise and time in atrial fibrillation (Stronger for Longer) · **Length:** about 24 seconds
+
+> A year of exercise, and a calmer heart rhythm. A Norwegian trial gave about three hundred people with atrial fibrillation an exercise program on top of usual care. Heart monitors showed they spent about forty-five percent less time out of rhythm. Quality of life didn't improve more, and it's one trial. If you have AFib, plan exercise with your doctor. Follow for longevity habits that hold up.
+
+**Sources:** BMJ Group press release (Dec 2026), "Structured exercise linked to lower burden of common heart rhythm disorder"; ScienceDaily (Dec 25, 2026, from BMJ Group); ESC Congress 2026 press release (Aug 30, 2026). Paper: NEXAF, BMJ 2026;395:e091648, DOI 10.1136/bmj-2026-091648. 295 patients (147 exercise, 148 usual care), mean age 64, 70% men, non-permanent AF, previously under activity targets; three Norwegian centres. Programme: eight supervised high-intensity sessions in the first 4-6 weeks, then mainly remote home training with smartwatch/app guidance (ESC). AF burden 3.9% vs 7.1% (45% relative reduction, p=0.016); fewer AF-related hospital admissions; no difference in AF-related quality of life. Limits (BMJ): unblinded, continuous-monitoring challenges, may not generalise. "See your doctor" line is our caution, not the paper's. Counts as a heart topic. Don't say exercise cures or replaces AF treatment.
+
+---
+
 ## muscle-loss-dementia-link
 **Topic:** Curtin University meta-analysis: sarcopenia (age-related loss of muscle mass and strength) and dementia risk (Stronger for Longer) · **Length:** about 22 seconds
 
