@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## dry-january-month-off
+**Topic:** Dry January: what a month without alcohol may do, and who should check with a doctor first (Hype Check: the New Year challenge) · **Length:** about 22 seconds
+
+> Doing Dry January? A Cleveland Clinic liver specialist says a month off alcohol can calm the liver inflammation drinking causes, though serious damage may not fully heal. Mass General Brigham says sleep and energy may improve too. Drink every day? Ask your doctor first, because withdrawal can be dangerous. Follow before you try the next trend.
+
+**Sources:** Cleveland Clinic Health Essentials, "Is Doing a Dry January Good for Your Health?" (Dec 17, 2022; read Dec 29, 2026): liver specialist Jamile Wakim-Fleming MD says a month of sobriety "can decrease liver inflammation that alcohol causes", but a liver with severe damage "may not heal all of the way back" and fibrosis or cirrhosis can't always be reversed; counselor Alan Berki LISW-S: "alcohol withdrawal can be fatal", and daily drinkers or people with strong urges should ask a provider if it's safe. Mass General Brigham, "Dry January benefits" (modified Nov 9, 2026), Sarah Wakeman MD: better sleep, more energy, less reflux "may" follow; benefits "vary person to person"; shaky or anxious symptoms are a reason to talk to a professional. No study figures in either source, so put no numbers on screen. Leave weight loss out (STRATEGY: no weight-change topics in the New Year buffer).
+
+---
+
+## protein-enough-already
+**Topic:** Most Americans already eat enough protein; fiber is the bigger gap (Myth or Fact) · **Length:** about 23 seconds
+
+> Worried you're short on protein? Stanford experts say most Americans aren't: men average about ninety to a hundred grams a day, women sixty-five to seventy-five. The bigger gap may be fiber. Only about five percent of Americans get enough. Needs vary with age and training, so check with a dietitian. Follow for the next myth on trial.
+
+**Sources:** Stanford Medicine Insights, Rachel Tompa, "How much protein should we really be eating? Five things to know" (Mar 25, 2026), reprinted by SciTechDaily (Apr 11, 2026); read Dec 29, 2026. NHANES intake: US men about 90-100 g/day, women 65-75 g/day, "already in line with new recommendations" (revised federal guidance 1.2-1.6 g/kg, vs the old 0.8 g/kg RDA). Christopher Gardner PhD: the old RDA was set 20% above the average requirement to cover 98% of adults; "most Americans eat 80, 90, 100 grams." Only 5% of Americans meet the fiber recommendation. Marily Oppezzo PhD: people over 40 and people on weight-loss medicines may benefit from more protein; strength training is the "biggest thing that stops muscle loss." Don't tell anyone to eat less protein or give a personal gram target.
+
+---
+
 ## salt-substitute-swap
 **Topic:** Salt substitutes: few Americans use them, and a large trial of people at high stroke risk (Food on Trial) · **Length:** about 24 seconds
 

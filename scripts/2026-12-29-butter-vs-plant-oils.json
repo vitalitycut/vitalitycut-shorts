@@ -1,0 +1,12 @@
+{"tag":"FOOD ON TRIAL · BUTTER VS PLANT OILS","series":"Food on Trial","seed":5179,"format":"x-vs-y",
+ "bg_top":"#1F160A","bg_bottom":"#080502","fg":"#FAF6EE","accent":"#C9E265","muted":"#C2B8A3","chip_fg":"#1B2203",
+ "particles":"orbs","particle":"#C9E265","chord":[69.3,103.83,138.59,174.61],
+ "beats":[
+  {"label":"","text":"**Butter** lost this matchup to **plant oils.**","dur":2.6},
+  {"label":"Who was tracked","text":"Over **221,000** US adults, followed for up to **33 years.** Diets were logged every **4 years.**","note":"Zhang et al., JAMA Internal Medicine 2025","dur":4.6},
+  {"label":"Team butter","text":"The biggest **butter** eaters had a **15% higher** risk of dying during the study than the lightest.","dur":4.4},
+  {"label":"Team oil","text":"The biggest **olive, soybean** and **canola** oil users: **16% lower.**","note":"Harvard Gazette; American Heart Association","dur":4.0},
+  {"label":"The swap","text":"Modeled swap: just under a **tablespoon** of butter a day for plant oil, **17% lower** risk.","dur":4.4},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"It's **observational**: mostly white health professionals, diets self-reported. A **link, not proof.**","dur":5.2},
+  {"label":"","text":"Follow, and nominate the next **kitchen staple** for trial.","dur":3.0}
+ ]}
