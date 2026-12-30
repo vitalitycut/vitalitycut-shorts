@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## erythritol-zero-sugar-drinks
+**Topic:** Erythritol, the sweetener in many zero-sugar drinks and snacks: a lab study on brain blood-vessel cells (Hype Check: what's in the New Year "zero sugar" swap) · **Length:** about 23 seconds
+
+> Erythritol. It's in a lot of zero-sugar drinks and snacks. In a University of Colorado lab study, brain blood-vessel cells given about one sugar-free drink's worth for three hours made less nitric oxide, which helps vessels relax. But that was cells in a dish, not people, and it's generally considered safe. Follow before you buy the next trend.
+
+**Sources:** CU Boulder Today (Jul 14, 2025), "Common sugar substitute shown to impair brain cells, boost stroke risk", re-posted by ScienceDaily (Dec 29, 2026); read Dec 30, 2026. Paper: Berry AR, DeSouza CA et al., Journal of Applied Physiology 2025;138(6):1571, DOI 10.1152/japplphysiol.00276.2025. Human cerebral endothelial cells exposed for three hours to "about the same amount of erythritol contained in a typical sugar-free beverage": significantly less nitric oxide, more endothelin-1 and reactive oxygen species, t-PA response "markedly blunted". Earlier human association: Witkowski et al., Nature Medicine 2023 (DOI 10.1038/s41591-023-02223-9), ~4,000 people, higher blood erythritol linked to heart attack or stroke over 3 years; association only. Live Science (outside expert Amy Reichelt, University of Adelaide): "done in a controlled setting on isolated cells"; "generally considered safe by regulatory agencies". DeSouza: one dose only, "can't define a specific safe upper limit". Counts as a lab-only study (max 1 every 3 days) and touches stroke/heart: don't say erythritol causes strokes, and don't use the 30 g figure (sources disagree on where it comes from).
+
+---
+
+## meditation-mistake-signal
+**Topic:** Does 20 minutes of meditation make you sharper? A first-session EEG study (Myth or Fact) · **Length:** about 21 seconds
+
+> Twenty minutes of meditation makes you sharper? Sort of. In a Michigan State study, people who had never meditated did one guided session. Brain recordings showed a stronger signal when they made a mistake. But they didn't actually make fewer mistakes, and it was just one session. Follow for the next myth on trial.
+
+**Sources:** MSU Today (Nov 11, 2019), "How meditation can help you make fewer mistakes", re-posted by ScienceDaily (Dec 28, 2026) with later research; read Dec 30, 2026. Paper: Lin Y, Eckerle WD, Peng LW, Moser JS, Brain Sciences 2019;9(9):226, DOI 10.3390/brainsci9090226. More than 200 participants (ScienceDaily: 212 female college students) with no meditation experience; 20-minute guided open monitoring meditation vs a recorded talk; EEG "error positivity" about half a second after an error was stronger in meditators. MSU: meditators "didn't have immediate improvements to actual task performance"; ScienceDaily: "Meditation is not a proven shortcut to eliminating everyday mistakes." Lin: future work needs broader groups and longer practice. Don't claim better focus, memory or performance; the result is a brain signal only. Note the sample was female college students only (ScienceDaily).
+
+---
+
 ## dry-january-month-off
 **Topic:** Dry January: what a month without alcohol may do, and who should check with a doctor first (Hype Check: the New Year challenge) · **Length:** about 22 seconds
 
