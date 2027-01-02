@@ -6,6 +6,24 @@ Tips: record in a quiet room with the phone about 6 inches from your mouth. Talk
 
 ---
 
+## fibermaxxing-slow-down
+**Topic:** "Fibermaxxing": most people fall short on fiber, but giant amounts aren't proven better (Myth or Fact) · **Length:** about 21 seconds
+
+> Fibermaxxing? Here's the catch. A UCLA dietitian says most people get around fifteen grams of fiber a day, and fewer than one in twenty Americans hit the recommendation. But there's no data that huge amounts beat just meeting it. Add fiber slowly, with water, or expect gas. Follow for the next myth on trial.
+
+**Sources:** UCLA Health, "Is 'fibermaxxing' a sound nutrition trend?" (Jan 6, 2026; read Jan 2, 2027): Yasi Ansari RDN: "Most people are getting around 15 grams a day"; going from "zero to 100" brings gas and bloating; increase slowly and drink more water; people with IBS, Crohn's or ulcerative colitis should see a dietitian. CU Anschutz, "Can a Fibermaxxing Social Media Trend Reverse America's 'Abysmal' Intake?" (Jan 26, 2026; read Jan 2, 2027): fewer than 5% of Americans meet the recommendation; Bonnie Jortberg PhD RDN: influencers push 50–70+ g, but "there's no data to show that that amount of fiber is more beneficial than getting what's recommended"; adapting "usually takes a couple of weeks". Trend timing: olive magazine's 2027 trend list (Dec 18, 2026) names fibremaxxing with protein. Don't put a single gram target on screen: the two sources give different recommended amounts (UCLA 25/38 g; CU Anschutz age-based).
+
+---
+
+## red-light-mask-reality
+**Topic:** Red light therapy masks and panels: where the evidence is decent, and where it's hype (Hype Check: a 2027 trend-list staple) · **Length:** about 23 seconds
+
+> Red light masks are everywhere. Scientific American looked at the research: red light has decent evidence for a few uses, like some skin ulcers and pattern hair loss. But plenty of devices make bold promises on weak data, and experts say many home gadgets may not deliver a real dose. Follow before you buy the next trend.
+
+**Sources:** Scientific American / Nature, Lynne Peeples, "Does red-light therapy work? Here's what the science says" (Mar 25, 2026; read Jan 2, 2027): a 2025 consensus review of 20+ specialists found it safe and effective for several types of ulcer, peripheral neuropathy, acute radiation dermatitis and androgenic alopecia; devices "often come with bold promises that rest on weak data"; Juanita Anders: many "fail to deliver a therapeutic dose"; muscle recovery, depression and pain evidence is early. Trend timing: olive magazine (Dec 18, 2026) "Light is the latest supplement"; Woman & Home (Dec 31, 2026) red light Pilates. Don't mention the cancer-therapy uses (channel rule), don't claim anti-aging skin effects, and don't make eye-safety claims (the source doesn't cover them).
+
+---
+
 ## erythritol-zero-sugar-drinks
 **Topic:** Erythritol, the sweetener in many zero-sugar drinks and snacks: a lab study on brain blood-vessel cells (Hype Check: what's in the New Year "zero sugar" swap) · **Length:** about 23 seconds
 

@@ -1,0 +1,13 @@
+{"tag":"HYPE CHECK · COLOSTRUM POWDER","series":"Hype Check","seed":6247,"format":"quick-explainer",
+ "bg_top":"#081A22","bg_bottom":"#02080B","fg":"#F3F6FA","accent":"#C9A7FF","muted":"#A9B7C2","chip_fg":"#1E0F33",
+ "particles":"fibers","particle":"#C9A7FF","chord":[55.0,82.41,110.0,138.59],
+ "beats":[
+  {"label":"","text":"Why is everyone scooping **colostrum** powder?","dur":2.8},
+  {"label":"What's in the tub","text":"It's the **first milk** a cow makes after giving birth, dried into a **powder.**","note":"Cleveland Clinic","dur":4.0},
+  {"label":"The pitch","text":"It's sold for **gut health,** immunity, even **skin** and **hair.**","dur":3.8},
+  {"label":"Best evidence","text":"In small trials it **blunted** the rise in **gut leakiness** after hard runs.","note":"Davison, Nutrients 2021 (review)","dur":4.6},
+  {"label":"Shakier ground","text":"Fewer **colds** in some athlete studies, mostly **self-reported.** Skin and hair: **no good evidence.**","note":"Cleveland Clinic; NewYork-Presbyterian","dur":4.8},
+  {"label":"Reality check","label_bg":"#F2C14E","text":"Studies are **small,** often **men only,** using specific products. Supplements aren't **FDA-approved** before sale.","note":"British Dietetic Association via olive; NYP","dur":5.4},
+  {"label":"Skip it if","text":"You have a **milk allergy,** lactose intolerance, or you're **pregnant.** Ask your doctor first.","note":"NewYork-Presbyterian","dur":4.4},
+  {"label":"","text":"Follow, and we'll vet the next **viral powder** before you **buy.**","dur":3.0}
+ ]}
